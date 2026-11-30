@@ -1,9 +1,10 @@
 # Kurikulum Project-Based Learning 12 Bulan
-### Platform Support UMKM — React, NestJS, PostgreSQL
+### Platform Omnichannel UMKM — React, NestJS, PostgreSQL, Redis, WAHA & n8n
 
-**Versi 3.0** — upgrade dari v2.2. Perubahan utama: **Bulan 1 sepenuhnya pra-coding** (AI Literacy, Computational Thinking & Algoritma, Desain Aplikasi & Bisnis, Pitching) — materi coding (TypeScript + React) dimulai di Bulan 2. Materi coding lanjutan dan backend bergeser masing-masing 1 bulan. Phase 4 (Production Engineering) dikompres dari 3 bulan jadi 2 bulan supaya total tetap 12 bulan.
+**Versi 4.0 (Edisi AI-Augmented Engineering)** — upgrade dari v3.0. Perubahan utama: menyesuaikan kecepatan dan kedalaman proyek untuk era AI coding yang masif. Menerapkan **Kebijakan AI 3 Level** per fase, model **Weekly Slice Anchor** (Senin–Kamis *adaptive pacing*, Jumat Konsolidasi, Sabtu Sprint Review tanpa materi baru) di Bulan 2–4, mengompres pengulangan CRUD di Bulan 6 secara paralel antar 3 squad, serta menaikkan kelas masalah di Bulan 7–11 ke **Payment Gateway Webhook + Locking, Redis/BullMQ, WAHA, Ekspedisi, n8n + AI WhatsApp Order Ingestion (Human-in-the-Loop), Live Beta UMKM Asli, dan Load Testing (`k6`)**.
 
-> **Product menjadi kendaraan belajar, bukan hadiah setelah peserta selesai belajar.**
+> **Product menjadi kendaraan belajar, bukan hadiah setelah peserta selesai belajar.**  
+> Lihat ringkasan peta slice lengkap di [PETA-SLICE-BULAN-2-12.md](PETA-SLICE-BULAN-2-12.md).
 
 ---
 
@@ -13,21 +14,21 @@
 |---|---|
 | **Peserta** | 12 lulusan SMA/SMK, sudah belajar HTML, CSS, Git & JavaScript dasar selama 2 bulan pre-program (99% belum pernah ngoding proyek nyata sebelumnya) |
 | **Durasi** | 12 bulan |
-| **Tech stack** | React, TypeScript, NestJS, PostgreSQL, Git, Figma |
+| **Tech stack** | React, TypeScript, NestJS, PostgreSQL, Redis + BullMQ, MinIO/S3, WAHA, n8n, Playwright, k6, Git, Figma |
 | **Tools kolaborasi** | simanajemen.my.id (board tugas, timeline, backlog) |
 | **Model kerja** | Tribe-like (ala tim software development), diterapkan dari bulan 1 — bukan model kelas akademik |
-| **Produk** | Satu Platform UMKM bersama (dibangun seluruh tribe) |
-| **Ritme belajar** | 3-4 sesi/minggu (materi + praktik) + jam mandiri/pairing. Rasio **30% teori : 70% praktik** |
+| **Produk** | Satu **Platform Omnichannel UMKM** bersama (Web Marketplace + WhatsApp AI Order Automation, dibangun seluruh tribe) |
+| **Ritme belajar** | Bulan 2–4: **Weekly Slice Anchor** (Senin–Kamis *adaptive pacing* + Daily Commit/Exit Check, Jumat Konsolidasi tanpa materi baru, Sabtu Sprint Review tanpa materi baru). Bulan 5–12: Sprint 2 mingguan. Rasio **30% teori : 70% praktik** |
 | **Materi yang sudah ada** | Pre-class 2 bulan (HTML, CSS, CLI/Git/GitHub, JavaScript) dan modul React bootcamp — dipakai sebagai referensi, tidak diulang (lihat Bulan 2-4) |
 
 ### Ringkasan 4 Fase
 
 | Fase | Bulan | Fokus | Kondisi di akhir fase |
 |---|---|---|---|
-| **1. Pra-Coding & Team Foundations** | 1-3 | Bulan 1: bekal pra-coding (AI, CT & Algoritma, Design, Pitching). Bulan 2-3: **Mini Katalog UMKM** (React + TypeScript + API palsu `json-server`) dibangun slice demi slice; TypeScript, React, HTTP sisi client, Git workflow, pairing, code review dasar, debugging, task breakdown | Peserta punya fondasi berpikir komputasional, desain, dan komunikasi; lalu mulai mampu bekerja sebagai **anggota software team**; Katalog jalan di frontend dan kontrak API-nya tertulis |
-| **2. Full-stack Foundations** | 4-5 | Bulan 4: API palsu diganti backend asli (NestJS, PostgreSQL) dengan slice & kontrak yang sama; Bulan 5: riset, desain, arsitektur, backlog, Sprint 0 | Bulan 4: Katalog full-stack end-to-end. Bulan 5: tribe siap bangun produk nyata & **sudah ada minimal satu vertical slice produk asli yang jalan** |
-| **3. Product Development** | 6-10 | Sprint-based, feature per feature (Epic → Feature → Story → Vertical Slice) | MVP Platform UMKM (auth, produk, search/filter, checkout, dashboard) feature-complete |
-| **4. Production Engineering** | 11-12 | Quality, production, release | Produk stabil, teruji, ter-deploy, terdokumentasi, didemokan ke publik |
+| **1. Pra-Coding & Team Foundations** | 1-3 | Bulan 1: bekal pra-coding (AI, CT & Algoritma, Design, Pitching). Bulan 2-3: **Mini Katalog UMKM** (React + TypeScript + API palsu `json-server`) dibangun slice demi slice (AI Level 1: Tutor + *Code Defense*) | Peserta punya fondasi berpikir komputasional, desain, dan komunikasi; mampu bekerja sebagai **anggota software team**; Katalog jalan di frontend dan kontrak API-nya tertulis |
+| **2. Full-stack Foundations** | 4-5 | Bulan 4: API palsu diganti backend asli (NestJS, PostgreSQL) dengan kontrak yang sama; Bulan 5: riset UMKM asli, desain Figma, arsitektur Docker, backlog, Sprint 0 + CI dasar (AI Level 2: Co-pilot) | Bulan 4: Katalog full-stack end-to-end. Bulan 5: tribe siap bangun produk nyata & **6 slice pondasi Sprint 0 sudah ter-merge di repo bersama** |
+| **3. Product & Systems Engineering** | 6-10 | Sprint 2 mingguan paralel antar 3 squad (AI Level 3: Coding Agent): Core MVP (M6) → Payment & Locking (M7) → Redis/BullMQ, WAHA & Ekspedisi (M8) → n8n + AI WA Ingestion HITL (M9) → Analytics Omnichannel & Live Beta UMKM (M10) | Platform Omnichannel UMKM feature-complete dan sudah menjalani **Live Beta** bersama UMKM asli |
+| **4. Production Engineering & Launch** | 11-12 | Automated Testing (Unit/Int/Playwright), **Load Testing (`k6`)**, OWASP Security Audit, CI/CD penuh, Observability, Game Day, Production Release `v1.0.0` & Demo Day | Produk stabil, teruji beban, aman, live di production, terdokumentasi, dan didemokan ke publik |
 
 > **Bulan = jendela indikatif, bukan deadline kaku.** Yang dijaga adalah *capability* dan *checkpoint* (lihat Bagian 15). Kalau progress peserta lebih lambat dari rencana, yang digeser/dipotong adalah **scope fitur**, bukan kualitas dan bukan pemahaman dasar.
 
@@ -238,28 +239,28 @@ Setelah menyelesaikan program, peserta diharapkan mampu (dengan pendampingan min
 
 ## 5. Product Context
 
-**Platform UMKM** — marketplace/etalase yang membantu UMKM berjualan online dan pembeli menemukan produk UMKM. Satu produk bersama, dibangun seluruh tribe.
+**Platform Omnichannel UMKM** — marketplace/etalase web yang terhubung dengan **otomatisasi transaksi WhatsApp (WAHA + n8n + AI Ingestion)** agar UMKM Indonesia dapat berjualan lewat web maupun chat WA tanpa stok berantakan. Satu produk bersama, dibangun seluruh tribe.
 
 | Aktor | Kebutuhan utama |
 |---|---|
-| **UMKM (merchant)** | Daftar, kelola produk, terima & kelola order, lihat performa jualan |
-| **Buyer** | Cari & filter produk, keranjang, checkout sederhana |
+| **UMKM (merchant & staff/kasir)** | Daftar, kelola produk & foto, terima order dari Web **dan** chat WA secara tersinkronisasi, konfirmasi transaksi WA dalam 1 klik, cek laporan omzet omnichannel |
+| **Buyer** | Cari & filter produk cepat, belanja multi-toko, cek ongkir ekspedisi, bayar lewat payment gateway sandbox, pantau resi, atau pesan langsung via WhatsApp |
 
 **Roadmap fitur (indikatif berbasis MoSCoW, bukan kontrak per bulan):**
 
 | Epic / Fitur | Prioritas | Isi | Kira-kira |
 |---|---|---|---|
-| **Katalog Produk & Pencarian** | **Must-Have** | Listing produk, kategori, lokasi/wilayah, harga, detail produk | Bulan 7–8 |
-| **Autentikasi & Dashboard Penjual** | **Must-Have** | Register/login UMKM & buyer, role, dashboard penjual (CRUD produk, upload gambar, statistik, manajemen stok) | Bulan 6, 7, 10 |
-| **Keranjang & Checkout Sederhana** | **Must-Have** | Keranjang, checkout sederhana, riwayat order, transaksi stok | Bulan 9 |
-| **Built-in WhatsApp (WAHA)** | **Could-Have** | Integrasi WAHA (WhatsApp HTTP API) di server/backend untuk notifikasi order & jalur pesan otomatis *(setelah inti backend siap)* | Bulan 10 |
-| **Automation Chatbot** | **Could-Have** | Pembeli chat ke bot → auto-respon, catat info pelanggan (nama, alamat, tujuan) untuk ekspedisi, & update stok aman lewat konfirmasi + DB transaction | Bulan 10 |
-| **Integrasi Ekspedisi Third-Party** | **Could-Have** | Cek ongkir & resi via pola *Shipping Adapter* + *Mock Provider* (J&T / agregator seperti Biteship/RajaOngkir sesuai akses sandbox) | Bulan 10–11 |
-| Fitur pelengkap lain (jika kapasitas ada) | **Could-Have** | Rating/review, notifikasi lanjutan, pencarian lebih pintar | Bulan 10–11 |
+| **Core Marketplace MVP (Paralel 3 Squad)** | **Must-Have** | Auth/RBAC, onboarding toko UMKM, Product CRUD multi-merchant + upload object storage (MinIO/R2/S3), Storefront publik, search/filter/pagination + DB indexing + Deploy Staging pertama | Bulan 6 |
+| **Transaksi Nyata & Payment Gateway** | **Must-Have** | Multi-merchant Cart, Checkout dengan DB Transaction & *row-level locking* (`SELECT ... FOR UPDATE`), Payment Gateway Sandbox (Midtrans/Xendit) + Webhook Signature Verification & Idempotency | Bulan 7 |
+| **Async Architecture, WAHA & Ekspedisi** | **Must-Have** | Background Jobs (**Redis + BullMQ**, retry, DLQ), notifikasi **WAHA** & generate Invoice PDF via worker, serta **Shipping Adapter** (RajaOngkir/Biteship sandbox + Mock + Redis Cache) untuk ongkir & resi | Bulan 8 |
+| **n8n Workflow + AI WA Order Ingestion (HITL)** | **Must-Have** | Self-hosted **n8n** menerima webhook WAHA → buffer percakapan → **LLM Structured Output** ekstrak item/qty → Internal API NestJS (HMAC + Idempotency-Key) → konfirmasi penjual (**Human-in-the-Loop**) via WA/Dashboard → potong stok & catat omzet. Plus **AI Product Listing Helper** (foto → auto-draft listing) | Bulan 9 |
+| **Analytics Omnichannel, Multi-Staff & Live Beta** | **Must-Have** | Laporan omzet Web vs WhatsApp, alert stok menipis, role Staff/Kasir + Audit Log, dan **Live Beta** bersama 3–5 UMKM asli | Bulan 10 |
+| **Production Hardening & Launch** | **Must-Have** | Unit/Integration/Playwright E2E, **Load Testing (`k6`)**, Security Audit (OWASP), CI/CD penuh, Observability (Sentry/Logs), Backup/Restore, Game Day, & Release `v1.0.0` | Bulan 11–12 |
+| Fitur pelengkap lain (jika kapasitas ada) | **Could-Have** | Rating/review, kupon diskon, pencarian semantik lanjutan | Pasca-MVP |
 
-> **Catatan Scope Bulan 2–4 vs Bulan 5+:** Fitur **Must-Have** menjadi fokus latihan fondasi di Bulan 2–4 (*Mini Katalog UMKM* tanpa WAHA/chatbot/ekspedisi). Ketiga fitur **Could-Have** (WAHA, Chatbot, Ekspedisi) baru masuk ke backlog dan dikerjakan setelah pondasi backend NestJS + PostgreSQL (Bulan 4) dan inti Must-Have beres.
+> **Catatan Scope Bulan 2–4 vs Bulan 5+:** Di Bulan 2–4 peserta membangun *Mini Katalog UMKM* secara mandiri per orang untuk fondasi React + TS + NestJS + PostgreSQL (AI Level 1–2). Mulai Bulan 5 seluruh 12 peserta bergabung di **1 repo produk asli bersama** dengan pembagian 3 squad paralel dan AI Level 3 (*Coding Agent*).
 
-**Di luar scope** (kecuali tribe sepakat dan kapasitas ada): payment gateway sungguhan, aplikasi mobile native, pemisahan jadi layanan-layanan terpisah (microservices).
+**Di luar scope** (kecuali tribe sepakat dan kapasitas ada): payment gateway live menggunakan uang sungguhan (cukup sandbox resmi), aplikasi mobile native, pemisahan jadi layanan-layanan terpisah (microservices), Kubernetes.
 
 **Product Owner:** di awal dipegang mentor/guru atau squad riset; mulai Bulan 9-10 peran ini dirotasi ke peserta, mentor jadi advisor.
 
@@ -301,6 +302,8 @@ Diterapkan dari hari pertama, bukan cuma pas project besar.
 9. **Tidak ada ujian akademik dan tidak ada ranking.** Yang dilihat adalah bukti capability (Bagian 12).
 10. **Timeline fleksibel, kualitas tidak.** Kalau telat, potong scope, bukan potong review/testing/pemahaman.
 11. **Keputusan penting dicatat.** Decision log ringan (tanggal, keputusan, alasan) — misal pilihan Tailwind vs CSS module, TypeORM vs Prisma, konvensi penamaan.
+12. **Kebijakan AI 3 Level (anti blind vibe-coding).** Bulan 2–3: AI = *Tutor* (wajib lulus *Code Defense* saat PR review); Bulan 4–5: AI = *Co-pilot* (ERD, kontrak API, & skenario uji tetap didesain manusia); Bulan 6–12: AI = *Coding Agent* secara penuh dengan standar penilaian tinggi pada arsitektur, concurrency, edge-case, automated test, & debugging.
+13. **Weekly Slice Anchor (Bulan 2–4).** Senin–Kamis berjalan adaptif sesuai daya serap kelas dengan syarat wajib harian: *1 Daily Working Commit* + *Exit Check 3 baris* di komentar Draft PR GitHub. **Jumat** = hari konsolidasi & PR review (tanpa materi baru). **Sabtu** = Sprint Review / Demo & Retro (tanpa materi baru).
 
 ---
 
@@ -726,20 +729,20 @@ Tiap slice mengikuti Learning Loop (Bagian 3.2) dan Slice Checklist (Bagian 3.3)
 
 | Minggu | Materi (dari draft awal) | Yang dijalankan paralel / tambahan |
 |---|---|---|
-| 1 | **Riset** — wawancara/survei ke UMKM asli, analisis kompetitor, susun problem statement & user persona (dikerjain lintas squad, digabung jadi satu requirement tribe). Persona UMKM dari Bulan 1 di-update dengan data riset asli. | Pembentukan squad baru. Mentor + Chapter Backend & QA/DevOps menyiapkan **starter repo** (struktur folder, database via container/lokal, template `.env`). |
-| 2 | **Desain** — wireframe → hi-fi mockup (Figma), design system dasar (warna, komponen, tipografi). Wireframe dari Bulan 1 jadi starting point. | Anggota yang berminat backend/frontend menyisihkan ±30-40% waktu buat *technical spike* & setup di repo asli, supaya gak menunggu desain selesai. |
-| 3 | **Arsitektur** — database schema (berdasarkan ERD yang sudah di-iterasi sejak Bulan 1; siapkan kolom opsional seperti `weight_gram` di produk & `shipping_address`/`courier_code`/`tracking_number`/`order_source` di order untuk mendukung fitur *Could-Have* nanti), API contract, struktur folder & coding convention (biar konsisten antar squad). | Mulai **Sprint 0**: tiap squad ambil satu-dua slice kecil di repo produk asli (lihat di bawah). |
-| 4 | Setup tools di simanajemen.my.id (board tugas, timeline), breakdown backlog jadi sprint 2 mingguan (Epic → Feature → Story/Task — pisahkan jelas mana **Must-Have** [Katalog, Dashboard Penjual, Order] dan mana **Could-Have** [WAHA, Chatbot, Ekspedisi]), sprint planning pertama. | Sprint 0 selesai & **didemokan** (pakai teknik pitching dari Bulan 1); disambung sprint planning untuk Sprint 1 (Bulan 6). |
+| 1 | **Riset** — wawancara/survei ke UMKM asli (termasuk mengamati pola chat jual-beli mereka di WhatsApp), analisis kompetitor, susun problem statement & user persona (dikerjain lintas squad, digabung jadi satu requirement tribe). Persona UMKM dari Bulan 1 di-update dengan data riset asli. | Pembentukan squad baru. Mentor + Chapter Backend & QA/DevOps menyiapkan **starter repo** + `docker-compose.yml` (PostgreSQL, Redis, MinIO/S3, WAHA, n8n) & template `.env`. |
+| 2 | **Desain** — wireframe → hi-fi mockup (Figma: Storefront, Dashboard UMKM, Inbox Transaksi WA), design system dasar (warna, komponen, tipografi). Wireframe dari Bulan 1 jadi starting point. | Anggota yang berminat backend/frontend menyisihkan ±30-40% waktu buat *technical spike* & setup di repo asli, supaya gak menunggu desain selesai. |
+| 3 | **Arsitektur** — database schema (berdasarkan ERD yang sudah di-iterasi sejak Bulan 1; siapkan kolom `order_source` [`WEB` \| `WHATSAPP`], `idempotency_key`, `payment_status`, `weight_gram`, `shipping_address`, `courier_code`, `tracking_number`), API contract, struktur folder & coding convention, serta **CI dasar (lint + typecheck + build di PR)** aktif sejak Sprint 0. | Mulai **Sprint 0**: tiap squad ambil satu-dua slice kecil di repo produk asli (lihat di bawah). |
+| 4 | Setup tools di simanajemen.my.id (board tugas, timeline), breakdown backlog jadi sprint 2 mingguan (Epic → Feature → Story/Task untuk 3 squad paralel), sprint planning pertama. | Sprint 0 selesai & **didemokan** (pakai teknik pitching dari Bulan 1); disambung sprint planning untuk Sprint 6.1 (Bulan 6). |
 
 ### Sprint 0 — Slice Pertama di Repo Produk Asli
 Tujuannya bukan fitur besar, tapi membuktikan bahwa 3 squad bisa bekerja bareng di satu repo dengan standar yang sama. Contoh pembagian (2 slice per squad atau bertahap, semuanya memakai schema & API contract asli):
 
-1. Health check endpoint + halaman status (bukti FE ↔ BE tersambung di repo asli)
+1. Health check endpoint (status DB + Redis) + halaman status (bukti FE ↔ BE tersambung di repo asli)
 2. List kategori produk (seed data → API → UI)
 3. List wilayah/lokasi (seed data → API → UI)
 4. Halaman "Daftar UMKM" read-only (sesuai hi-fi)
 5. Halaman "Daftar Produk" read-only (**List Product** produk asli, sesuai hi-fi)
-6. Halaman contoh komponen design system + layout bersama
+6. Halaman contoh komponen design system + App Shell (layout publik & dashboard)
 
 ### Output Bulan 5 (dipertahankan dari draft awal + ditambah)
 - problem statement, user persona (update dari Bulan 1)
@@ -759,25 +762,25 @@ Tujuannya bukan fitur besar, tapi membuktikan bahwa 3 squad bisa bekerja bareng 
 
 ---
 
-# Phase 3 — Product Development (Bulan 6-10)
+# Phase 3 — Product & Systems Engineering (Bulan 6-10)
 
-Tiap squad kerja end-to-end di slice yang jadi tanggung jawabnya: pairing internal squad + review lintas squad. Pendekatan feature-based dari draft awal dipertahankan.
+Tiap squad kerja end-to-end secara **paralel per domain** di 1 repo produk asli bersama, dengan AI Level 3 (*Coding Agent*) aktif penuh. Standar penilaian pindah dari "bisa menulis CRUD" ke **Spec-Driven Development, System Design, Concurrency, Edge-Case Handling, Automated Test, dan Debugging sistem terdistribusi**.
 
 ```text
 Epic → Feature → User Story / Task → Sprint → Vertical Slice → Review
 ```
 
-**Roadmap indikatif (dari draft awal):**
+**Roadmap indikatif (Edisi AI-Augmented Engineering):**
 
-| Bulan | Target Fitur (Epic) |
+| Bulan | Target Fitur & Sistem (Epic) |
 |---|---|
-| 6 | **Must-Have:** Autentikasi (register/login UMKM & buyer) + setup dasar dashboard penjual |
-| 7 | **Must-Have:** Manajemen produk (CRUD produk, upload gambar, kategori) |
-| 8 | **Must-Have:** Pencarian & filter produk (kategori, lokasi/wilayah, harga) |
-| 9 | **Must-Have:** Keranjang, checkout sederhana, & transaksi order |
-| 10 | **Must-Have + Could-Have:** Dashboard penjual (statistik jualan, manajemen stok) + fitur lanjutan hasil riset Bulan 1 (*Built-in WhatsApp WAHA*, *Automation Chatbot* [respon, catat info pelanggan ekspedisi, update stok], & *Integrasi Ekspedisi Third-Party* bila Must-Have beres) |
+| **6** | **Core MVP Paralel (3 Squad):** Auth/RBAC & Onboarding Toko (Squad A), Product CRUD + Object Storage MinIO/R2/S3 (Squad B), Storefront Publik + Search/Filter/Pagination + DB Indexing (Squad C) + **Deploy Staging Pertama** |
+| **7** | **Transaksi Nyata & Payment Gateway:** Multi-Merchant Cart, Checkout Engine (`ACID` DB Transaction + *row-level locking* `SELECT ... FOR UPDATE`), Payment Gateway Sandbox (Midtrans/Xendit) + Webhook Signature Verification & Idempotency |
+| **8** | **Async Architecture, Ekspedisi & WAHA:** Background Jobs (**Redis + BullMQ**, Retry & Dead-Letter Queue), Notifikasi **WAHA** & Invoice PDF via Worker, serta **Shipping Adapter** (RajaOngkir/Biteship Sandbox + Mock + Redis Cache) untuk ongkir & resi |
+| **9** | **n8n Workflow Automation & AI WhatsApp Order Ingestion (HITL):** Self-hosted **n8n** menerima webhook WAHA → buffer chat multi-turn → **LLM Structured Output** ekstrak item/qty → Internal API NestJS (HMAC + Idempotency-Key) → konfirmasi penjual (**Human-in-the-Loop**) via WA/Dashboard → potong stok & catat omzet. Plus **AI Product Listing Helper** (foto → auto-draft listing) |
+| **10** | **Analytics Omnichannel, Multi-Staff & Live Beta UMKM Asli:** Dashboard omzet gabungan **Web vs WhatsApp**, role Staff/Kasir + Audit Log, dan **Live Beta 2 minggu bersama 3–5 UMKM asli** (Sentry, triase bug produksi, iterasi cepat) |
 
-Ini contoh roadmap, **bukan deadline absolut**. Kalau sebuah epic belum selesai, scope-nya dipotong per slice (mana yang *must*, mana yang *nice to have*) dan sisanya digeser — lihat aturan "kalau telat" di Bagian 10.
+Ini roadmap indikatif, **bukan deadline absolut**. Kalau sebuah epic belum selesai, scope-nya dipotong per slice (mana yang *must*, mana yang *nice to have*) dan sisanya digeser — lihat aturan "kalau telat" di Bagian 10.
 
 **Setiap sprint punya tiga dimensi:**
 
@@ -789,154 +792,147 @@ Ini contoh roadmap, **bukan deadline absolut**. Kalau sebuah epic belum selesai,
 
 Dengan begitu setiap sprint adalah sekaligus **delivery unit + learning unit**.
 
-**Ritme (dari draft awal, disederhanakan):** sprint planning di awal sprint → update harian/async tiap squad → sprint demo = **tribe showcase** tiap 2 minggu (progress ditunjukkan ke "product owner") → retro singkat di akhir sprint → sesi Chapter mingguan.
+**Ritme:** sprint planning di awal sprint → update harian/async tiap squad → sprint demo = **tribe showcase** tiap 2 minggu (progress ditunjukkan ke "product owner") → retro singkat di akhir sprint → sesi Chapter mingguan.
 
-**Peran mentor:** lebih intens di Bulan 6-7 (banyak konsep baru diterapkan real), lalu makin dilepas di Bulan 8-10 supaya peserta makin mandiri.
-
----
-
-## Bulan 6 — Autentikasi & Dasar Dashboard
-
-**Epic:** Autentikasi & Dashboard shell. **Mode mentor:** intens.
-
-| Sprint | A. Product | B. Engineering | C. Team |
-|---|---|---|---|
-| **6.1 Register & Login** | UMKM & buyer bisa register dan login | Password hashing, JWT, DTO validation, auth guard, environment config; form & API client di React (simpan token, kirim di header) | PR kecil dan disiplin, review lintas squad pertama di repo asli, pertama kali memakai DoD v1 dan menangani merge conflict nyata |
-| **6.2 Role & Dashboard Shell** | User diarahkan sesuai role (buyer vs UMKM); dashboard UMKM punya layout dasar & profil UMKM | Role-based access (guard), protected route, komposisi layout, alur migrasi database | Ketergantungan antar squad (shell dipakai semua), protokol perubahan API contract |
-
-**Chapter (topik muncul sesuai kebutuhan sprint):**
-- *Backend:* kenapa password harus di-hash, JWT, guard → diskusi kesalahan umum dari PR.
-- *Frontend:* auth state, protected route, penanganan token.
-- *Design:* implementasi design system & handoff Figma → kode.
-- *QA & DevOps:* test case manual auth (happy path + kasus gagal), template bug report, kebersihan secret & `.env` (security awareness Intro).
-
-**Bukti belajar:** PR auth, demo, peserta bisa menjelaskan "kenapa password di-hash", bug report auth.
+**Peran mentor:** lebih intens di Bulan 6-7 (arsitektur paralel & concurrency), lalu makin dilepas di Bulan 8-10 supaya peserta makin mandiri.
 
 ---
 
-## Bulan 7 — Manajemen Produk
+## Bulan 6 — Core MVP Paralel (Kompresi Fondasi E-Commerce)
 
-**Epic:** Manajemen produk (CRUD, gambar, kategori). **Mode mentor:** intens → mulai dikurangi.
+**Epic:** Auth/RBAC, Onboarding Toko, Manajemen Produk + Object Storage, dan Storefront Publik + Search/Filter. **Mode mentor:** intens.
+
+*Karena peserta sudah membangun CRUD + Kategori + Filter di Bulan 2–4 dan mulai memakai AI Level 3, fondasi MVP dieksekusi paralel oleh 3 squad dalam 1 bulan.*
 
 | Sprint | A. Product | B. Engineering | C. Team |
 |---|---|---|---|
-| **7.1 Product CRUD** | UMKM bisa **membuat, melihat, mengedit, dan menghapus** produknya | REST API, DTO validation, PostgreSQL, relasi merchant → product, otorisasi (UMKM hanya bisa ubah produk sendiri), pagination server-side, form React | Task breakdown per slice, PR, code review, pairing driver/navigator, demo, retro |
-| **7.2 Gambar & Kategori** | Produk punya gambar & kategori; halaman detail produk | File upload, validasi tipe/ukuran file, penyimpanan file (sederhana untuk MVP), tampilan gambar & optimasi ukuran dasar | Handling perubahan requirement di tengah sprint, sesi tanya-jawab dengan product owner |
+| **6.1 Auth, Produk & Storefront** | **Squad A:** Register/Login (JWT + Refresh), RBAC (`BUYER`, `MERCHANT`, `ADMIN`).<br>**Squad B:** Product CRUD multi-merchant + soft delete & stok dasar.<br>**Squad C:** Storefront per slug toko, katalog publik, halaman detail produk. | Password hashing, JWT + Refresh Token, Auth & Ownership Guard (**anti-IDOR**: UMKM A tidak bisa ubah produk UMKM B), protected routes, kontrak API paralel | PR kecil dan disiplin, review lintas squad pertama di repo asli, DoD v1, menangani merge conflict nyata |
+| **6.2 Onboarding, Object Storage, Search & Staging** | **Squad A:** Onboarding Profil UMKM (alamat asal kirim, nomor WA bisnis) & Dashboard Shell.<br>**Squad B:** Upload multi-foto produk.<br>**Squad C:** Search, filter kategori/wilayah/harga, sorting & pagination URL state. | Upload ke **Object Storage (MinIO/R2/S3)**, validasi MIME/ukuran, optimasi gambar, **DB Indexing + `EXPLAIN ANALYZE`** pada seed ribuan produk, **Deploy Staging Pertama** | Ketergantungan antar squad, protokol perubahan API contract, integrasi staging bersama |
 
-**Contoh pembagian slice Sprint 7.1 antar 3 squad** (pecah per aktor/halaman secara adil dan hindari dua squad mengerjakan file/slice yang sama): Squad 1: Create & Edit Product + Kategori · Squad 2: List Product (halaman UMKM) & Delete + konfirmasi UI · Squad 3: Listing & detail produk untuk buyer. Ketergantungan ditangani lewat seed data + API contract dari Bulan 5.
+**Chapter:** Backend (JWT/RBAC, anti-IDOR, indexing), Frontend (auth state, upload preview, URL state), Design (handoff Figma → komponen), QA & DevOps (object storage, deploy staging, secret management).
 
-**Contoh alur Chapter → Squad (capability accelerator):**
+**Checkpoint Keluar Bulan 6:** Core Marketplace MVP live di **Staging** dengan performa query terukur.
 
-```text
-Sprint: Product CRUD
-   ↓
-Backend Chapter: DTO + validation
-   ↓
-Squad: Implement
-   ↓
-Code Review
-   ↓
-Chapter: Diskusi common mistakes dari PR yang masuk
+---
+
+## Bulan 7 — Transaksi Nyata, Concurrency & Payment Gateway
+
+**Epic:** Multi-Merchant Cart, Checkout Engine (*anti-overselling*), & Payment Gateway Sandbox. **Mode mentor:** intens → mulai dikurangi.
+
+| Sprint | A. Product | B. Engineering | C. Team |
+|---|---|---|---|
+| **7.1 Multi-Merchant Cart & Checkout Engine** | Buyer bisa belanja dari 1 atau beberapa toko; harga di-*snapshot* saat order; stok tervalidasi real-time; riwayat order buyer & merchant. | **Database Transaction (`ACID`)**, *pessimistic row locking* (`SELECT ... FOR UPDATE`) untuk mencegah **race condition / overselling** saat 2 pembeli checkout stok terakhir bersamaan, *stock reservation & auto-expiry*. | Integrasi lintas squad (Cart ↔ Product ↔ Order), uji skenario concurrency bersama |
+| **7.2 Payment Gateway Integration (Midtrans / Xendit Sandbox)** | Buyer membayar via VA/QRIS/e-wallet sandbox; status order berubah otomatis saat bayar berhasil/kedaluwarsa. | **Payment Adapter**, **Webhook Signature Verification** (anti-spoofing), **Idempotency Ledger** (webhook datang 2x tidak menggandakan mutasi), state machine (`PENDING` → `PAID` \| `EXPIRED` \| `FAILED` + *stock rollback* otomatis). | Pembagian tugas Adapter vs Webhook vs UI, dokumentasi trade-off & skenario uji callback |
+
+**Chapter:** Backend (ACID transaction, row locking, webhook idempotency), Frontend (cart sync, status pembayaran real-time), QA & DevOps (simulasi request paralel & replay webhook).
+
+**Checkpoint Keluar Bulan 7:** Simulasi 10 request checkout bersamaan pada barang berstok 1 hanya meloloskan 1 order; webhook pembayaran ganda terbukti aman (idempotent).
+
+---
+
+## Bulan 8 — Asynchronous Architecture, Ekspedisi & WAHA
+
+**Epic:** Background Jobs (Redis + BullMQ), Notifikasi WAHA & Invoice PDF, serta Integrasi Ekspedisi. **Mode mentor:** mulai dilepas.
+
+| Sprint | A. Product | B. Engineering | C. Team |
+|---|---|---|---|
+| **8.1 Background Jobs (Redis + BullMQ) & WAHA** | Notifikasi order baru, pembayaran sukses, dan Invoice PDF terkirim otomatis ke WA buyer & penjual tanpa memperlambat response checkout. | Arsitektur **Producer–Queue–Worker** (Redis + BullMQ), **Exponential Backoff Retry**, **Dead-Letter Queue (DLQ)**, integrasi **WAHA** (nomor sandbox), generator Invoice PDF di worker. | Pemisahan tanggung jawab API sinkron vs Worker asinkron, monitoring antrean bersama |
+| **8.2 Integrasi Ekspedisi 3rd-Party (RajaOngkir / Biteship Sandbox + Mock)** | Buyer melihat pilihan ongkir otomatis saat checkout; UMKM input/generate resi; buyer memantau timeline paket. | **Shipping Adapter Pattern** + Mock Fallback, **Redis Caching** untuk hasil cek ongkir (latensi <50ms & hemat kuota API), *circuit breaker / graceful fallback* saat API eksternal timeout. | **Mid-project reflection** (retro mendalam fase ini) & **rotasi peran/chapter singkat** |
+
+**Chapter:** Backend (BullMQ, retry/DLQ, Redis cache, Adapter pattern), Frontend (UI pilih kurir, timeline tracking), QA & DevOps (resilience testing: matikan container WAHA/ekspedisi untuk uji fallback).
+
+**Checkpoint Keluar Bulan 8:** Mematikan container WAHA sementara tidak membuat checkout error; saat WAHA dinyalakan lagi, antrean pesan di BullMQ otomatis terkirim ulang.
+
+---
+
+## Bulan 9 — n8n Workflow Automation & AI WhatsApp Order Ingestion (HITL)
+
+**Epic:** Sinkronisasi transaksi chat WhatsApp ke stok & omzet platform menggunakan **n8n + WAHA + LLM Structured Output** dengan **Human-in-the-Loop (HITL)**, plus **AI Product Listing Helper**. **Mode mentor:** advisor; peran product owner mulai dirotasi ke peserta.
+
+```mermaid
+flowchart LR
+    WA["Chat WA Pembeli ↔ Penjual<br/>(WAHA)"] -->|Webhook| N8N["n8n Workflow<br/>(Buffer & Orchestrator)"]
+    N8N -->|Fetch Katalog| API["NestJS Core API"]
+    N8N -->|Structured Output + Confidence| LLM["LLM Engine"]
+    LLM --> N8N
+    N8N -->|POST /internal/wa-orders<br/>HMAC + Idempotency-Key| API
+    API -->|Simpan PENDING_CONFIRMATION| DB[(PostgreSQL)]
+    N8N -->|Kirim Ringkasan| Seller["WA Penjual / Dashboard UMKM<br/>(Human-in-the-Loop)"]
+    Seller -->|Balas YA / Klik Approve| API
+    API -->|DB Transaction + Row Lock<br/>Potong Stok & Catat Omzet| DB
 ```
 
-**Bukti belajar:** fitur CRUD yang jalan, PR + review, peserta bisa menjelaskan kenapa validation dan otorisasi diperlukan, demo ke product owner.
-
----
-
-## Bulan 8 — Pencarian & Filter
-
-**Epic:** Pencarian & filter produk. **Mode mentor:** mulai dilepas.
+**Aturan Emas Arsitektur Bulan 9:**
+1. **n8n = Orchestrator, NestJS = Single Source of Truth.** n8n **dilarang** query langsung ke PostgreSQL; semua mutasi wajib lewat Internal API NestJS berproteksi **HMAC/API Key** + **`Idempotency-Key`** (`wa_message_id`).
+2. **Human-in-the-Loop (HITL) Wajib.** AI tidak boleh memotong stok secara buta; hasil ekstraksi disimpan sebagai `PENDING_CONFIRMATION` lengkap dengan *confidence score* dan butuh konfirmasi penjual (`YA` di WA / klik *Approve* di Dashboard).
 
 | Sprint | A. Product | B. Engineering | C. Team |
 |---|---|---|---|
-| **8.1 Search & Filter Dasar** | Buyer bisa cari produk berdasarkan nama serta filter kategori & harga | Query parameter, `WHERE`/`LIKE`/`ORDER BY`, DTO untuk query, pagination; React: state di URL, debounce input; **CI dasar** (lint + build di PR) | Perubahan API contract lintas squad, review lintas squad untuk modul bersama |
-| **8.2 Filter Wilayah & Performa** | Filter lokasi/wilayah, sorting | Index database (pengenalan), `EXPLAIN` sederhana, seed data volume lebih besar; **deploy staging pertama** (dipandu mentor + Chapter QA & DevOps) | **Mid-project reflection** (retro lebih dalam soal fase ini); **rotasi peran/chapter singkat** (misal yang di frontend coba QA) |
+| **9.1 n8n Pipeline + AI Chat Ingestion & Inbox WA** | **Squad A:** n8n (Docker) menerima webhook WAHA, buffer chat multi-turn, ekstrak item/qty/alamat via LLM.<br>**Squad B:** NestJS Internal Order API (`order_source = 'WHATSAPP'`).<br>**Squad C:** Dashboard **"Inbox Transaksi WA"** (transkrip chat, skor *confidence*, tombol **Approve / Edit / Reject**). | Self-hosted **n8n**, *multi-turn conversation buffering*, **LLM Structured Output (JSON Schema)**, HMAC Guard + `Idempotency-Key`, state machine (`PENDING_CONFIRMATION` → `CONFIRMED` → `CANCELLED`), guardrails anti-prompt-injection. | Kolaborasi lintas 3 layer (Automation Pipeline ↔ Core Backend ↔ Dashboard UI) dengan kontrak payload JSON ketat |
+| **9.2 2-Way WA Confirmation & AI Product Listing Helper** | 1) Penjual cukup balas `YA`/`BATAL` di WA untuk menyetujui/membatalkan order WA (stok terpotong/rollback otomatis).<br>2) UMKM upload foto produk dari HP → AI buat draf judul, deskripsi, & kategori. | 2-way webhook routing di n8n, **stock deduction & rollback transaction**, multimodal LLM (*image-to-listing*), **rate-limiting AI endpoint** per merchant untuk kendali biaya token. | Uji end-to-end 10 skenario chat WA nyata (bahasa tidak baku, revisi pesanan, barang ambigu) |
 
-**Chapter:** Backend (query, index), Frontend (state di URL, performa render dasar), QA & DevOps (CI dasar, staging), Design (usability check hasil filter).
-
-**Bukti belajar:** demo search/filter, penjelasan kenapa query lambat setelah data banyak, refleksi hasil rotasi.
+**Checkpoint Keluar Bulan 9:** Chat WA tidak baku berhasil diekstrak n8n+AI, dikonfirmasi penjual <5 detik, stok web langsung berkurang akurat, dan omzet tercatat — tanpa duplikasi saat webhook diulang.
 
 ---
 
-## Bulan 9 — Keranjang & Checkout Sederhana
+## Bulan 10 — Analytics Omnichannel, Multi-Staff & Live Beta UMKM Asli
 
-**Epic:** Keranjang & checkout. **Mode mentor:** advisor; peran product owner mulai dirotasi ke peserta.
+**Epic:** Dashboard analitik gabungan Web vs WhatsApp, role Staff/Kasir + Audit Log, dan **Live Beta bersama 3–5 UMKM asli**. **Mode mentor:** advisor; squad memimpin planning sendiri.
 
 | Sprint | A. Product | B. Engineering | C. Team |
 |---|---|---|---|
-| **9.1 Keranjang** | Buyer bisa tambah/ubah/hapus item di keranjang | State keranjang (context/state di React + persist di backend), relasi user–cart–item, validasi stok | Integrasi lintas squad (cart bergantung ke produk & auth), integration testing manual bersama |
-| **9.2 Checkout & Order** | Buyer bisa checkout; UMKM melihat order masuk & mengubah statusnya; riwayat order | Database **transaction**, model order & order item, simpan harga saat order (snapshot), aturan bisnis (stok gak boleh minus), format error API yang konsisten | Negosiasi scope ("checkout sederhana": tanpa payment gateway sungguhan), keputusan trade-off dicatat |
+| **10.1 Analytics Omnichannel & Multi-Staff** | Laporan omzet gabungan (**Web vs WhatsApp**), produk terlaris, alert stok menipis, undang role **Staff/Kasir** dengan izin terbatas, dan **Audit Log** perubahan stok/order. | Query agregasi PostgreSQL (`GROUP BY`, `DATE_TRUNC`, indexing), granular RBAC (Owner vs Staff), immutable audit log table, export CSV/Excel. | Squad memimpin sprint planning sendiri; product owner dirotasi ke peserta |
+| **10.2 Live Beta Launch (3–5 UMKM Asli)** | Onboarding 3–5 UMKM asli (atau simulasi toko aktif 2 minggu) ke lingkungan Beta; kumpulkan feedback, triase bug nyata, dan iterasi cepat. | Feature flags dasar, **Sentry** / structured error logging, siklus *reproduce → fix → deploy*, bayar tech debt prioritas tinggi. | Rotasi **On-Call Support & Bug-Fix Sprint**; menyusun daftar temuan untuk hardening Bulan 11 |
 
-**Chapter:** Backend (transaction, aturan bisnis di service), Frontend (form checkout, state global sederhana), QA & DevOps (skenario uji checkout end-to-end manual), Design (alur checkout).
+**Checkpoint keluar Bulan 10 ("Feature Complete & Field-Tested"):** Seluruh fitur inti (Marketplace, Payment Webhook, Redis/BullMQ, Ekspedisi, WAHA + n8n AI Ingestion HITL, Analitik Omnichannel) berjalan end-to-end di lingkungan Beta bersama user nyata; bug & tech debt terdata.
 
-**Bukti belajar:** demo alur buyer → UMKM, penjelasan kenapa perlu transaction & snapshot harga.
-
----
-
-## Bulan 10 — Dashboard Penjual, Konsolidasi, & Fitur Could-Have
-
-**Epic:** Dashboard penjual (statistik & stok) + fitur lanjutan (*Could-Have* hasil riset Bulan 1: WAHA, Chatbot Automation, & Ekspedisi). **Mode mentor:** advisor; squad menjalankan planning sendiri.
-
-| Sprint | A. Product | B. Engineering | C. Team |
-|---|---|---|---|
-| **10.1 Statistik Jualan & Stok *(Must-Have)*** | Penjual melihat ringkasan jualan (total, per produk, per periode), mengelola stok, dan melihat indikator stok menipis | Query agregasi (`GROUP BY`, filter tanggal), grafik sederhana di React (satu library, dipilih tribe), konsistensi stok dengan order, rapikan tech debt | Squad memimpin sprint planning sendiri; product owner dirotasi ke peserta |
-| **10.2 Fitur Lanjutan *(Could-Have — Opsional Terurut)*** | **Prioritas 1:** Built-in WhatsApp (**WAHA**) untuk notifikasi pesanan otomatis & balas pesan.<br>**Prioritas 2:** **Automation Chatbot** (pembeli → chat bot: respon tanya-jawab, catat info pelanggan untuk ekspedisi, konfirmasi order & update stok).<br>**Prioritas 3:** **Integrasi Ekspedisi Third-Party** (J&T / agregator ongkir & resi). | Webhook WAHA (pakai nomor testing sandbox, bukan nomor utama pedagang), flow chatbot terstruktur dengan **konfirmasi wajib sebelum DB Transaction update stok** (anti-*race condition*), dan pola **Shipping Adapter + Mock Provider** (pakai sandbox agregator bila API resmi kurir butuh legalitas usaha PT/CV) | Feature-complete review: pastikan **Must-Have** 100% beres dulu; eksekusi *Could-Have* sesuai prioritas & kapasitas |
-
-**Checkpoint keluar Bulan 10 ("Feature Complete"):** semua fitur **Must-Have** MVP (Katalog + Dashboard Penjual + Order) jalan end-to-end di staging; daftar bug/tech debt terdata; fitur **Could-Have** (WAHA, Chatbot, Adapter Ekspedisi, atau fitur opsional lain) yang belum masuk/tuntas hanya dilanjutkan di Bulan 11 sebelum *feature freeze* kalau kapasitas & kualitas benar-benar memungkinkan.
-
-**Bukti belajar (Fase 3 keseluruhan):** riwayat PR & review selama 5 bulan, demo tiap sprint, kemampuan menjelaskan keputusan desain/arsitektur pada slice sendiri, peer feedback, catatan retro.
+**Bukti belajar (Fase 3 keseluruhan):** riwayat PR & review selama 5 bulan, demo tiap sprint, kemampuan menjelaskan keputusan arsitektur (concurrency, idempotency, async queue, HITL), peer feedback, catatan retro.
 
 ---
 
-# Phase 4 — Production Engineering (Bulan 11-12)
+# Phase 4 — Production Engineering & Launch (Bulan 11-12)
 
-Fase ini bukan sekadar "fitur tambahan + QA → deployment → demo", tapi transisi ke cara berpikir produksi:
+Fase ini berfokus pada transisi ke cara berpikir produksi:
 
 ```text
-Build → Test → Deploy → Observe → Fix → Improve → Release → Demo
+Build → Test → Load Test → Secure → Deploy → Observe → Fix → Release → Demo
 ```
-
-**Catatan v3:** Phase 4 dikompres dari 3 bulan (v2.2) menjadi 2 bulan. Bulan Quality dan Production digabung jadi satu bulan intensif (Bulan 11), dan Release & Demo tetap 1 bulan (Bulan 12). Ini membutuhkan disiplin scope yang ketat — fokus ke testing dan deployment untuk alur kritis, bukan menguji segalanya.
 
 ---
 
-## Bulan 11 — Quality + Production (Gabungan)
+## Bulan 11 — Quality, Scale & Production Readiness (`DoD v2` & `DoD v3`)
 
-**Tujuan:** produk bisa dipercaya DAN berjalan di lingkungan nyata. Peserta belajar menguji apa yang mereka bangun sekaligus bertanggung jawab atas operasinya. **Definition of Done v2** (slice baru punya test untuk logika pentingnya) dan **DoD v3** (siap deploy) berlaku bersamaan.
+**Tujuan:** produk teruji otomatis, tahan beban, aman dari celah OWASP umum, ter-deploy otomatis ke production, dan terpantau. **DoD v2** dan **DoD v3** berlaku penuh.
 
-**Fokus capability:** testing & QA (Core), security awareness (Core), deployment & CI/CD (Core), logging/monitoring & operasi (Core), performance awareness, debugging & code review (Continuous).
+**Fokus capability:** automated testing (Core), load testing & performance (Core), security hardening OWASP (Core), CI/CD & deployment (Core), observability & incident response (Core).
 
 | Minggu | Fokus | Aktivitas |
 |---|---|---|
-| 1 | **Unit & integration testing** | Konsep test (kenapa & apa yang diuji), unit test service NestJS dan komponen React yang penting. Tiap squad menulis test untuk slice yang mereka bangun sendiri (*test what you built*). Test API + database (integration), E2E dasar untuk 2-3 alur kritis (misal login, buat produk, checkout). **Feature freeze** di akhir minggu ini. |
-| 2 | **QA workflow, bug bash & security** | Bug reporting yang baik, triase (severity vs prioritas), **bug bash** lintas squad, siklus fix → verifikasi. Security awareness (validasi input, injection, XSS, secret, otorisasi) dan performance awareness (query lambat, pagination, ukuran gambar) sebagai checklist review. Perbaiki temuan bug bash. |
-| 3 | **CI/CD & Deployment** | Environments (local / staging / production), konfigurasi & secret per environment, container dasar, pipeline CI (lint, test, build) di setiap PR. Deploy otomatis ke staging, deploy ke production (server sederhana/PaaS — dipilih tribe & mentor sesuai biaya), domain/HTTPS dasar, kesadaran rollback. |
-| 4 | **Observe, incident & dokumentasi** | Logging, monitoring (uptime/health check, error log), kesadaran backup (backup & **uji restore**). **Incident simulation ("game day"):** mentor sengaja mengganggu staging (env var salah, DB mati, deploy bermasalah), squad mendeteksi, mendiagnosis, memperbaiki, lalu menulis mini postmortem tanpa menyalahkan orang. Dokumentasi teknis (README, arsitektur, API docs, runbook cara deploy/rollback), user manual. |
+| 1 | **Automated Testing (Unit, Integration & Playwright E2E) + Feature Freeze** | Unit & integration test untuk logika kritis (DB Transaction locking, webhook idempotency, internal WA order API) + E2E (Playwright) untuk 3 alur utama (Auth, Checkout + Payment Callback, Approve Transaksi WA). **Feature freeze** di akhir minggu 1. |
+| 2 | **Load Testing (`k6`) & Security Hardening (OWASP)** | Uji beban dengan **k6** (simulasi ratusan *concurrent users* browsing & checkout bersamaan), identifikasi bottleneck DB/API dan optimasi. Audit keamanan OWASP: IDOR antar toko, SQL/NoSQL injection, XSS, verifikasi signature webhook (Payment & WAHA/n8n), rate limiting, & secret hygiene. |
+| 3 | **Full CI/CD Pipeline & Production Deployment** | Pipeline CI/CD penuh (lint + typecheck + test + build Docker) di setiap PR, pemisahan environment (`local`/`staging`/`production`), deploy otomatis ke staging, deploy production (domain + HTTPS + strategi rollback), n8n & WAHA terkonfigurasi aman di server produksi. |
+| 4 | **Observability, Backup/Restore & Game Day ("Chaos Simulation")** | Structured logging + Sentry + health check + alerting otomatis jika API/Worker/n8n down, **uji backup & restore PostgreSQL secara nyata**. **Game Day:** mentor sengaja memicu gangguan di staging (DB penuh / Redis mati / webhook flood), squad mendeteksi, memperbaiki, lalu menulis *blameless mini postmortem* & runbook operasional. |
 
-- **Fitur Could-Have / Opsional** (WAHA & Chatbot Automation, Adapter Ekspedisi, rating/review, notifikasi, pencarian lebih pintar): hanya jika backlog *Must-Have* Bulan 6-10 selesai dan kualitas oke; dikerjakan sebagai slice kecil dengan test sejak awal dan tidak melewati feature freeze.
-- **Tanggung jawab operasional ringan:** tiap minggu ada satu squad yang bertugas memantau health check & log, supaya peserta merasakan tanggung jawab operasional dasar.
 - **Tidak dipakai:** Kubernetes, orkestrasi kompleks, microservices.
-- **Chapter:** QA & DevOps memimpin (pola test, bug triage, CI/CD); Backend (logging, konfigurasi produksi, testing); Frontend (build produksi, performa muat, testing & E2E); Design (usability review, aksesibilitas dasar, materi user manual).
-- **Persiapan Demo Day:** squad riset mulai menyiapkan rencana (siapa diundang, format acara).
-- **Bukti belajar:** test di PR, kualitas bug report, kontribusi bug bash, PR perbaikan bug, deploy yang dilakukan sendiri, runbook, mini postmortem, dokumentasi.
+- **Chapter:** QA & DevOps memimpin (k6, CI/CD, Playwright, observability); Backend (optimasi query, security, backup/restore); Frontend (build produksi, E2E, UX polish); Design (aksesibilitas & user manual).
+- **Bukti belajar:** automated test hijau di CI, laporan hasil load test k6 sebelum vs sesudah optimasi, laporan audit OWASP, deploy mandiri, runbook, mini postmortem.
 
-**Checkpoint keluar Bulan 11 ("Production Ready"):** alur kritis punya test otomatis; tidak ada bug severity tinggi yang terbuka; hasil bug bash tertangani; produk live, health check & log berfungsi, backup pernah diuji restore, dokumentasi teknis & pengguna tersedia.
+**Checkpoint keluar Bulan 11 ("Production Ready"):** Lolos target load test k6, 0 temuan security severity tinggi, alur kritis punya test otomatis di CI, produk + n8n + WAHA live di production, restore DB pernah terbukti berhasil, dokumentasi & runbook siap.
 
 ---
 
-## Bulan 12 — Release & Demo
+## Bulan 12 — Production Launch, Real Iteration & Demo Day
 
-**Tujuan:** stabil, dirilis, dan diperlihatkan ke publik; peserta merefleksikan perjalanan dan menyusun langkah belajar berikutnya.
+**Tujuan:** merilis versi `v1.0.0` ke publik, menjalankan satu siklus iterasi berbasis data nyata, merampungkan portofolio engineering, dan mempresentasikan produk secara live di Demo Day.
 
 | Minggu | Fokus | Aktivitas |
 |---|---|---|
-| 1 | **Stabilization** | Perbaiki temuan user testing, jalankan ulang alur E2E, release checklist, code freeze. **User testing bareng UMKM asli** kalau memungkinkan. |
-| 2 | **Final release** | Tag/versi rilis, catatan rilis (changelog), verifikasi production, user testing putaran kedua kalau memungkinkan. Laporan akhir tribe. |
-| 3 | **Persiapan Demo Day** | Latihan presentasi (pakai teknik pitching dari Bulan 1), skenario demo, cadangan (misal rekaman video kalau jaringan bermasalah), materi tiap squad. |
-| 4 | **Demo Day & refleksi** | Showcase final ke sekolah/orang tua/komunitas, idealnya undang UMKM asli buat coba produknya langsung. Refleksi tribe: apa yang dipelajari, tantangan terbesar sepanjang 12 bulan. Peer feedback terakhir — antar squad saling kasih apresiasi & masukan. |
+| 1 | **Production Release (`v1.0.0`) & Live Monitoring** | Rilis resmi `v1.0.0` (git tag + changelog), pantau metrik real-time (error rate, queue latency, akurasi ekstraksi AI di n8n), tangani hotfix terukur jika ada insiden. |
+| 2 | **Post-Launch Iteration & Engineering Portfolio** | Satu siklus perbaikan cepat berbasis data produksi nyata + **Code Freeze**. Tiap peserta menyusun **Architecture Case Study & Engineering Portfolio** (PR terbaik, ADR, hasil load test k6, postmortem yang pernah ditangani). |
+| 3 | **Persiapan Demo Day** | Latihan presentasi (teknik pitching 5 babak dari Bulan 1), skenario **live demo end-to-end** (termasuk kirim chat WA sungguhan di atas panggung → n8n+AI proses → penjual approve → stok di web berkurang real-time) + video cadangan. |
+| 4 | **Demo Day, Evaluasi Akhir & Career Roadmap** | Showcase final ke sekolah/orang tua/komunitas/UMKM asli/praktisi industri, refleksi akhir 12 bulan, peer feedback terakhir, dan **Individual Engineering Roadmap** pasca-kelulusan. |
 
-- **Individual learning roadmap:** tiap peserta menyusun rencana belajar lanjutan berdasarkan *capability snapshot* terakhir (Bagian 12), plus **portofolio** (pilihan PR/slice yang bisa dijelaskan sendiri).
-- **Bukti belajar:** rilis final, demo, refleksi, peer feedback, portofolio.
+- **Bukti belajar:** rilis `v1.0.0`, live demo end-to-end, *Architecture Case Study* portofolio, refleksi, peer feedback, roadmap individu.
 
 ---
 
@@ -1033,10 +1029,10 @@ Chapter session berikutnya: bahas common mistakes dari PR nyata
 
 | Chapter | Topik | Biasanya muncul ketika... |
 |---|---|---|
-| **Backend** | HTTP/API, NestJS, SQL, validation, error handling, arsitektur, testing, performance | Bulan 4: slice pertama; M6: auth; M7: CRUD; M8: query lambat; M9: transaction; M11: testing |
-| **Frontend** | React, component design, state management, integrasi API, form, aksesibilitas, testing | Bulan 4: integrasi API; M6: auth state; M7: form/upload; M8: state di URL; M11: testing & E2E |
-| **Design** | UX research, wireframe, UI, design system, usability | Bulan 4 (intro); M5: desain produk; M6-7: handoff; M11: usability review |
-| **QA & DevOps** | Testing, bug reporting, CI/CD, deployment, monitoring, quality practices | Bulan 4: test manual; M8: CI & staging; M11: testing & production |
+| **Backend** | HTTP/API, NestJS, SQL, validation, RBAC/anti-IDOR, DB Transaction & locking, webhook idempotency, Redis/BullMQ, Internal API (HMAC), testing, performance | Bulan 4: slice pertama; M6: auth & indexing; M7: locking & payment webhook; M8: BullMQ & Redis cache; M9: n8n internal API & HITL; M10: agregasi; M11: testing & hardening |
+| **Frontend** | React, component design, state management, integrasi API, form/upload, URL state, real-time status, Inbox WA UI, aksesibilitas, Playwright E2E | Bulan 4: integrasi API; M6: auth/upload/URL state; M7: cart & payment status; M8: kurir & tracking; M9: Inbox Transaksi WA & AI listing; M11: E2E |
+| **Design** | UX research, wireframe, UI, design system, usability, UX alur omnichannel (Web ↔ WA) | Bulan 4 (intro); M5: desain produk; M6-7: handoff; M9: UX konfirmasi WA HITL; M10: feedback UMKM Beta; M11: usability review |
+| **QA & DevOps** | Testing, Docker Compose, CI/CD, staging/production deploy, object storage, resilience testing, n8n/WAHA ops, k6 load testing, OWASP, monitoring & Game Day | Bulan 4: test manual; M5: Docker & CI dasar; M6: staging pertama; M8: resilience testing; M9: n8n self-hosted ops; M10: Sentry; M11: k6, OWASP & production |
 
 ### 11.4 Prinsip
 - Chapter **bukan silo**: fitur tetap dimiliki squad, bukan chapter.
@@ -1112,16 +1108,18 @@ Mentor bukan pusat semua keputusan. Perannya bergeser dari pengajar → coach �
 |---|---|---|
 | Git + repo hosting | Versi kode, PR, review | Bulan 1 (untuk artefak), Bulan 2 (untuk kode) |
 | simanajemen.my.id | Board tugas, timeline, backlog | Board sederhana Bulan 1; setup penuh Bulan 5 |
-| Editor + linter/formatter | Konsistensi kode | Bulan 2-3 |
-| AI tools (ChatGPT, dll.) | Asisten belajar & debugging | Bulan 1 (dengan etika & batasan yang jelas) |
+| Editor + linter/formatter (`oxlint` + Prettier) | Konsistensi kode | Bulan 2-3 |
+| AI tools (ChatGPT, Coding Agent) | Level 1 Tutor (M2-3), Level 2 Co-pilot (M4-5), Level 3 Coding Agent (M6-12) | Bulan 1 (dengan kebijakan AI 3 level yang ketat) |
 | Node.js/npm, `json-server` (API palsu), DevTools Network, REST client | Menjalankan starter, API palsu, uji API | Bulan 2 (npm, json-server, DevTools), Bulan 3-4 (REST client) |
-| PostgreSQL + ORM (TypeORM **atau** Prisma) | Database | Bulan 4 |
-| Figma | Desain | Intro Bulan 1 (wireframe), penuh Bulan 5 |
-| Swagger/OpenAPI (opsional) | API contract | Bulan 5-6 |
-| CI (pada platform repo yang dipakai) | Lint/build/test di PR | Bulan 8 (dasar), Bulan 11 (penuh) |
-| Framework test (unit, integration, E2E) | Testing | Bulan 11 |
-| Container, hosting sederhana, monitoring uptime | Deployment & observasi | Staging Bulan 8, production Bulan 11 |
-| WAHA (WhatsApp HTTP API) & API Ekspedisi / Agregator *(sandbox/mock)* | Built-in WhatsApp, chatbot order/ekspedisi, & cek ongkir/resi | Bulan 10 (opsional *Could-Have*, pasca-*Must-Have* beres) |
+| PostgreSQL + ORM (TypeORM **atau** Prisma) | Database relasional | Bulan 4 |
+| Figma | Desain UI/UX & Design System | Intro Bulan 1 (wireframe), penuh Bulan 5 |
+| Docker Compose, Swagger/OpenAPI, CI Dasar | Environment bersama, API contract, lint/build di PR | Bulan 5 (Sprint 0) |
+| Object Storage (MinIO / Cloudflare R2 / S3) & Staging Hosting | Upload multi-foto produk & deploy staging | Bulan 6 |
+| Payment Gateway Sandbox (Midtrans / Xendit) | Pembayaran virtual & uji webhook idempotency | Bulan 7 |
+| Redis + BullMQ, WAHA, API Ekspedisi (RajaOngkir/Biteship Sandbox) | Background jobs, retry/DLQ, notifikasi WA, caching ongkir | Bulan 8 |
+| n8n (self-hosted Docker) & LLM API (Structured Output + Multimodal) | Workflow automation WAHA, AI WA Order Ingestion (HITL), AI Listing Helper | Bulan 9 |
+| Sentry / Structured Logging | Error tracking & observability Live Beta | Bulan 10 |
+| Playwright, Jest/Vitest, `k6`, Full CI/CD & Production Hosting | Automated E2E/unit/integration test, load testing, production deploy | Bulan 11 |
 
 Tool baru hanya masuk kalau lolos filter Bagian 3.4.
 
@@ -1219,6 +1217,17 @@ Bukan "semua peserta jadi expert", tapi: peserta bisa membangun, memahami, mengu
 | **Bulan 12** | Release & Demo (sama) | Release & Demo (sama) | Tidak berubah |
 | **Jalur paralel** | Sesi paralel CT/desain/AI di samping slice | **Dihapus** — topik ini sekarang punya bulan sendiri (Bulan 1); di bulan coding tinggal *diterapkan* sebagai kebiasaan | Lebih fokus; tidak menambah beban ceremony di bulan coding |
 | **Capability snapshot** | Akhir Bulan 2, 4, 9, 12 | Akhir Bulan 1, 3, 5, 10, 12 | Menyesuaikan checkpoint baru |
+
+### v3 → v4 (Edisi AI-Augmented Engineering)
+
+| Bagian | Versi 3 | Versi 4 | Alasan |
+|---|---|---|---|
+| **Kebijakan AI** | AI sebagai asisten umum | **Kebijakan AI 3 Level** (M2–3 Tutor + Code Defense, M4–5 Co-pilot, M6–12 Coding Agent) | Mengantisipasi penggunaan AI yang masif tanpa membuat peserta jadi *blind vibe coder* |
+| **Ritme Bulan 2–4** | Tugas harian kaku per materi | **Weekly Slice Anchor** (Senin–Kamis *adaptive pacing* + Daily Commit/Exit Check, Jumat Konsolidasi, Sabtu Sprint Review tanpa materi baru) | Fleksibel terhadap daya serap kelas namun tetap menjaga disiplin commit & kualitas PR mingguan |
+| **Bulan 6–8** | 3 bulan penuh mengulang Auth, Product CRUD, & Search/Filter | **Dikompres jadi Bulan 6 (paralel 3 squad)** + Deploy Staging; Bulan 7 = Transaksi Locking & Payment Gateway Webhook; Bulan 8 = Redis/BullMQ, WAHA & Ekspedisi | Di era AI, CRUD adalah komoditas; waktu dialihkan ke *concurrency, idempotency, & async systems* |
+| **Bulan 9** | Cart & Checkout sederhana tanpa payment | **n8n Workflow Automation + AI WhatsApp Order Ingestion (HITL)** + AI Product Listing Helper | Menjawab realita UMKM Indonesia (transaksi via WA) sambil melatih batas *Workflow Orchestrator* vs *Core Backend* |
+| **Bulan 10** | Statistik + *Could-Have* 2 minggu | **Analytics Omnichannel (Web vs WA), Multi-Staff + Audit Log, & Live Beta bersama 3–5 UMKM asli** | Peserta merasakan bug, feedback, dan tekanan operasi user nyata sebelum masuk Production Hardening |
+| **Bulan 11–12** | Test dasar, CI/CD, 4 minggu stabilisasi/demo | Ditambah **Load Testing (`k6`)**, audit OWASP menyeluruh, **Production Release `v1.0.0` + 1 siklus iterasi nyata**, dan **Architecture Case Study** portofolio | Menyesuaikan kedalaman *production engineering* dengan skala sistem omnichannel yang dibangun |
 
 ---
 

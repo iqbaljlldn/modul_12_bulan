@@ -185,17 +185,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_02b.md`
+Lanjutkan di branch mingguan **`feat/slice-6-validasi-dan-toast`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Jelaskan jawaban 3 pertanyaan berikut dengan bahasamu sendiri:
-   - Mengapa `ToastContext` diinisialisasi dengan nilai `null` di `createContext<ToastContextValue | null>(null)`?
-   - Mengapa pemisahan 3 file (`ToastContext.ts`, `ToastProvider.tsx`, `useToast.ts`) lebih disukai dibanding menaruh semuanya di satu file `Toast.tsx`? *(Kaitkan dengan aturan `oxlint` / Vite Fast Refresh!)*
-   - Sebutkan satu contoh kasus penggunaan Context API di aplikasi UMKM selain sistem notifikasi (toast)!
-3. Commit dan buka PR di repositori pribadimu untuk direview rekan squad.
+1. **Working Commit:** Pastikan 3 file Context (`ToastContext.ts`, `ToastProvider.tsx`, `useToast.ts`) dan pemasangan `<ToastProvider>` di `main.tsx` lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: arsitektur 3 file ToastContext tanpa warning Fast Refresh)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa `ToastContext` diinisialisasi dengan nilai `null`?
+     2. Mengapa pemisahan 3 file lebih disukai dibanding 1 file `Toast.tsx`? *(Kaitkan dengan `oxlint` / Vite Fast Refresh)*
+     3. Sebutkan 1 contoh kasus penggunaan Context API lain di aplikasi UMKM!
 
 ---
 

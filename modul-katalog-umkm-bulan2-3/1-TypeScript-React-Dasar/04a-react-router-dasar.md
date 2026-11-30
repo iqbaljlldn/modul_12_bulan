@@ -132,62 +132,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_04a.md` *(atau sesuai struktur folder arahan mentor)*
+Buat branch mingguan **`feat/slice-4-routing-dan-audit`** dan buka **Draft PR** ke `main` di GitHub:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buat sebuah rancangan komponen mini navigasi bernama `UserGreetingRoute.tsx`:
-   - Komponen tersebut menggunakan hook `useParams<{ username: string }>()`.
-   - Mengambil nilai `username` dari parameter URL.
-   - Menampilkan salam personal: `<h2>Selamat Datang, {username}!</h2>`.
-   - Menampilkan tautan kembali ke halaman utama: `<Link to="/">Ke Katalog</Link>`.
-   - Tuliskan kode komponen dan baris `<Route>` yang dibutuhkan untuk mendaftarkannya di `App.tsx` (misalnya pada path `"/greeting/:username"`).
-4. Jawab 2 pertanyaan pemahaman:
-   - Mengapa kita tidak boleh menggunakan tag HTML biasa `<a href="...">` untuk navigasi antar halaman di dalam aplikasi React SPA?
-   - Mengapa nilai parameter yang dihasilkan oleh `useParams()` selalu bertipe `string` (atau `undefined`), meskipun di URL kita mengetikkan angka seperti `/products/15`?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_04a.md`)
-
-````markdown
-# Tugas Mandiri 04a — React Router Dasar
-Nama: Lukman Hakim
-Squad: Squad 2
-Tanggal: 19 November 2026
-
-## 1. Kode Komponen UserGreetingRoute
-```tsx
-import { useParams, Link } from 'react-router-dom'
-
-function UserGreetingRoute() {
-  const { username } = useParams<{ username: string }>()
-
-  return (
-    <div className="greeting-card">
-      <h2>Selamat Datang, {username ?? 'Tamu'}!</h2>
-      <p>Terima kasih telah mengunjungi etalase UMKM kami.</p>
-      <Link to="/">← Kembali ke Katalog</Link>
-    </div>
-  )
-}
-
-export default UserGreetingRoute
-```
-
-Pendaftaran rute di `App.tsx`:
-```tsx
-<Route path="/greeting/:username" element={<UserGreetingRoute />} />
-```
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. Tag `<a href>` memicu perilaku bawaan browser untuk melakukan refresh halaman secara penuh (*full page reload*). Hal ini merusak pengalaman mulus aplikasi SPA, membuang state yang tersimpan di memori JavaScript, dan memaksa browser mengunduh ulang seluruh file aset. Komponen `<Link>` menggunakan HTML5 History API di balik layar untuk mengubah URL tanpa memuat ulang halaman.
-2. Karena seluruh isi alamat URL di bilah peramban (*address bar*) pada dasarnya adalah barisan teks karakter (string). Komputer tidak bisa menebak apakah angka "15" di URL dimaksudkan sebagai nomor identitas atau teks biasa, sehingga React Router selalu mengembalikannya dalam bentuk tipe `string`. Jika kita membutuhkan nilai angka untuk kalkulasi atau query API, kita wajib mengonversinya secara sadar menggunakan `Number(id)`.
-````
+1. **Working Commit:** Pasang `react-router-dom`, bungkus `<App />` dengan `<BrowserRouter>`, dan siapkan rute awal serta `<Link>` di proyekmu. Pastikan `npm run lint` & `npm run build` hijau, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `BrowserRouter`, `<Routes>`, dan navigasi `<Link>` tanpa reload)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa tidak boleh memakai `<a href="...">` untuk navigasi internal SPA?
+     2. Mengapa nilai hasil `useParams()` selalu bertipe `string | undefined` meski URL-nya `/products/15`?
 
 ---
 

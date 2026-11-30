@@ -154,17 +154,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_03b.md`
+Lanjutkan di branch mingguan **`feat/slice-7-cari-filter-pagination`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Jelaskan jawaban 3 pertanyaan pemahaman:
-   - Mengapa menyimpan state pencarian dan filter di URL jauh lebih unggul dibandingkan menyimpannya di `useState` biasa?
-   - Apa bahaya menggabungkan query string secara manual tanpa menggunakan `new URLSearchParams()`?
-   - Mengapa total seluruh data dikirim lewat header `X-Total-Count`, bukan dimasukkan di dalam array data produk?
-3. Commit dan buka PR di repositori pribadimu untuk direview rekan squad.
+1. **Working Commit:** Pastikan `fetchPage<T>` di `src/api/http.ts` dan query `URLSearchParams` di `src/api/products.ts` lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `fetchPage` membaca header `X-Total-Count` dari `json-server@0.17.4`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa menyimpan state pencarian dan filter di URL lebih unggul daripada `useState` biasa?
+     2. Apa bahaya menggabungkan query string manual tanpa `new URLSearchParams()`?
+     3. Mengapa total seluruh data dikirim lewat header `X-Total-Count`, bukan dimasukkan ke dalam array produk?
 
 ---
 

@@ -28,7 +28,7 @@ Jadwal harian residensial berdurasi 250 menit dibagi menjadi 3 blok terstruktur:
 | *Istirahat* | 10.00 - 10.30 | 30 menit | Istirahat penyegaran, camilan, dan rileksasi mata. |
 | **Blok 2** | 10.30 - 11.20 | 50 menit | **Pairing & Debug Clinic (Tanpa Materi Baru):** Murid berpasangan (driver mengetik, navigator menyimak, tukar peran tiap 25m). Mentor berkeliling membantu debugging TypeScript, Tailwind, React Hooks, atau Git. |
 | *Istirahat* | 11.20 - 13.00 | 100 menit | Istirahat siang, makan, ibadah, dan rehat. |
-| **Blok 3** | 13.00 - 14.20 | 80 menit | **Tugas Mandiri (20-30m):** Dikerjakan individual di kelas dalam folder repo proyek (`tugas/tugas_<kode>.md`), mentor siaga menjawab pertanyaan.<br>**PR Code Review Checklist & Lightning Demo (50m):** Murid membuka PR ke branch `main` repo pribadinya. Minimal 1 rekan squad mereview dengan **Checklist Dasar** (nama jelas? tipe benar? ada bug? lolos `npm run lint` & `npm run build`?), dilanjutkan demo singkat 1-2 squad. |
+| **Blok 3** | 13.00 - 14.20 | 80 menit | **Senin–Kamis — Daily Ship & Exit Check (20-30m):** Murid push minimal **1 working commit** pada **Draft PR** branch Slice minggu ini sesuai progres materi yang didapat hari itu, lalu menulis **3 baris Exit Check** di komentar Draft PR GitHub *(apa yang jalan hari ini, 1 hal yang masih bingung/error, dan 1 jawaban cek pemahaman)*.<br>**Jumat (Konsolidasi — Tanpa Materi Baru):** Buffer penyelesaian materi Senin–Kamis, mengerjakan **1 tugas konsolidasi mingguan (`tugas/minggu-<n>-slice-<x>.md`)**, mengubah Draft PR jadi **Ready for Review**, dan **PR Cross-Review** memakai **Checklist Dasar** + lightning demo. |
 | **Malam** | Fleksibel | Bebas | **Tidak ada tugas wajib.** Menjaga ritme istirahat murid. Hanya bahan bacaan santai atau tantangan opsional di `LATIHAN-TAMBAHAN.md` bagi yang selesai lebih cepat. |
 
 ### Sabtu: Sprint Review & Retrospektif Mingguan (Tanpa Materi Baru)
@@ -39,40 +39,30 @@ Jadwal harian residensial berdurasi 250 menit dibagi menjadi 3 blok terstruktur:
 
 ---
 
-## 2. Peta Sesi 4 Minggu (Senin–Jumat Materi & Praktik + Sabtu Review Tanpa Materi Baru)
+## 2. Peta Sesi 4 Minggu (Senin–Kamis *Adaptive Pacing* + Jumat Konsolidasi + Sabtu Review)
+
+Kecepatan penyampaian unit di hari **Senin–Kamis** bersifat elastis (*adaptive pacing*) sesuai daya serap kelas, **selama Jumat dikunci tanpa materi baru** untuk konsolidasi & PR Review, dan **Sabtu Sprint Review** tetap menguji target Slice minggu tersebut:
 
 ```text
-Minggu 1: Kategori, Tailwind CSS v4 & Custom Hook (Slice 5)
-  Hari 1:  01a Styling Standar Tribe: Tailwind CSS v4 & Komponen UI Atomik (Button, Input, Badge)
-  Hari 2:  01b Custom Hooks: Konsep, Rules of Hooks & useCategories (Graceful Degradation)
-  Hari 3:  01c Slice 5: Migrasi Styling Katalog, Pilihan Kategori & Custom Hook useProducts
-  Hari 4:  01d Pemantapan Slice 5: Terapkan Badge di ProductCard & Uji Ketahanan API
-  Hari 5:  Konsolidasi Slice 5, Debug Clinic & PR Cross-Review Squad (tanpa materi baru)
-  Sabtu:   Sprint Review 1 (Target: UI Tailwind v4 rapi, relasi kategori & useProducts jalan)
+Minggu 1 — Anchor: Slice 5 (Tailwind v4, Kategori & Custom Hook) | Branch: feat/slice-5-tailwind-kategori-hooks
+  Senin–Kamis (Elastis): 01a Tailwind & UI Atomik → 01b Custom Hook useCategories → 01c Slice 5 useProducts & Kategori → 01d Badge & Graceful Degradation
+  Jumat (Tanpa Materi Baru): Buffer Slice 5, Debug Clinic, tugas/minggu-1-slice-5.md, Ready for Review & PR Cross-Review
+  Sabtu (Tanpa Materi Baru): Sprint Review 1 (Target: UI Tailwind v4 rapi, relasi kategori & useProducts jalan)
 
-Minggu 2: Validasi Form & Notifikasi Global Context (Slice 6)
-  Hari 6:  02a Validasi Form Murni (validate, validateEdit, FormErrors, aria-invalid)
-  Hari 7:  02b Context API & Global Toast Notification (Arsitektur 3 File & Vite Fast Refresh)
-  Hari 8:  02c Slice 6: Integrasi Validasi ke ProductForm/ProductEditForm & Toast CRUD
-  Hari 9:  02d Pemantapan Slice 6: Varian Warna Toast & Real-time Error Clearance
-  Hari 10: Konsolidasi Slice 6, Debug Clinic & PR Cross-Review Squad (tanpa materi baru)
-  Sabtu:   Sprint Review 2 & Retrospektif Tengah Bulan (Target: Validasi & Toast lengkap)
+Minggu 2 — Anchor: Slice 6 (Validasi Form & Context Toast) | Branch: feat/slice-6-validasi-dan-toast
+  Senin–Kamis (Elastis): 02a Validasi Form Murni → 02b Context API 3 File → 02c Slice 6 Integrasi Validasi & Toast → 02d Varian Toast & Error Clearance
+  Jumat (Tanpa Materi Baru): Buffer Slice 6, Debug Clinic, tugas/minggu-2-slice-6.md, Ready for Review & PR Cross-Review
+  Sabtu (Tanpa Materi Baru): Sprint Review 2 & Retrospektif Tengah Bulan (Target: Validasi & Toast lengkap)
 
-Minggu 3: Cari, Filter, Urutkan, Pagination & URL State (Slice 7)
-  Hari 11: 03a Debounce 400ms & Optimasi Input Pencarian (useDebouncedValue + cleanup)
-  Hari 12: 03b State di URL (useSearchParams) & Server-side Query + Header X-Total-Count
-  Hari 13: 03c Bagian 1: Tipe ProductFilters, fetchPage, API Query Params & reloadToken useProducts
-  Hari 14: 03c Bagian 2: Komponen ProductFilters, Pagination & Penggabungan ProductsPage
-  Hari 15: 03d Pemantapan Slice 7: Empty State, Reset Filter, Uji Back/Forward & PR Review
-  Sabtu:   Sprint Review 3 (Target: Search, Filter, Sort, Pagination tahan F5 & shareable)
+Minggu 3 — Anchor: Slice 7 (Cari, Filter, Sort, Pagination & URL State) | Branch: feat/slice-7-cari-filter-pagination
+  Senin–Kamis (Elastis): 03a Debounce 400ms → 03b URL Search Params & X-Total-Count → 03c Slice 7 Filter & Pagination (2 hari) → 03d Empty State & History
+  Jumat (Tanpa Materi Baru): Buffer Slice 7, Debug Clinic, tugas/minggu-3-slice-7.md, Ready for Review & PR Cross-Review
+  Sabtu (Tanpa Materi Baru): Sprint Review 3 (Target: Search, Filter, Sort, Pagination tahan F5 & shareable)
 
-Minggu 4: Desain Responsif, Kontrak API Tertulis & Showcase (Slice 8)
-  Hari 16: 04a Desain Responsif Mobile-First dengan Tailwind CSS (uji DevTools 375px-768px)
-  Hari 17: 04b Slice 8: Audit Endpoint src/api/* & Susun docs/kontrak-api.md + decision-log.md
-  Hari 18: 04c Audit Kualitas Kode (oxlint, tsc -b, hapus kode mati) & Konsolidasi Kontrak API Squad
-  Hari 19: Pemolesan Akhir, PR Final Repo Pribadi & Finalisasi Slide/Dokumen Kontrak Squad
-  Hari 20: Gladi Resik Showcase 5 Menit per Squad & Survei Peminatan Chapter (tanpa materi baru)
-  Sabtu:   Sprint Review 4 / Showcase Akhir Bulan 3 (Mini Katalog UMKM v2 + Presentasi Kontrak API)
+Minggu 4 — Anchor: Slice 8 (Responsif, Kontrak API & Showcase v2) | Branch: feat/slice-8-responsif-dan-kontrak-api
+  Senin–Kamis (Elastis): 04a Desain Responsif Mobile-First → 04b Slice 8 Kontrak API & Decision Log → 04c Audit Kualitas Kode (oxlint & build)
+  Jumat (Tanpa Materi Baru): Finalisasi docs/kontrak-api.md & decision-log.md Squad, tugas/minggu-4-slice-8.md, PR Final & Gladi Resik
+  Sabtu (Tanpa Materi Baru): Sprint Review 4 / Showcase Akhir Bulan 3 (Mini Katalog UMKM v2 + Presentasi Kontrak API + Survei Chapter)
 ```
 
 ---
@@ -89,27 +79,19 @@ Minggu 4: Desain Responsif, Kontrak API Tertulis & Showcase (Slice 8)
 
 ---
 
-## 4. Tabel Tugas Mandiri per Sesi & Deliverable Squad
+## 4. Model Deliverable: Weekly Slice Anchor & Daily Exit Check
 
-Tugas mandiri dikerjakan individual pada **Blok 3** (estimasi 20-30 menit) di kelas, disimpan di `tugas/tugas_<kode>.md` pada repositori masing-masing, lalu di-review lewat PR menggunakan **Checklist Code Review Dasar**:
+Agar murid tetap terpantau setiap hari tanpa terbebani membuat banyak file laporan administratif per sesi, kita menerapkan pola **Draft PR Mingguan**:
 
-| Sesi | Kode Tugas | Judul Tugas / Aktivitas | Estimasi / Jenis |
+- **Senin–Kamis (Blok 3 — *Daily Ship & Exit Check*):** Murid mendorong minimal **1 working commit** pada branch Slice minggu ini sesuai materi yang dipelajari hari itu, lalu menulis **3 baris Exit Check** di komentar **Draft PR** GitHub *(format di `0-Persiapan/03-alur-git-dan-pr.md`)*.
+- **Jumat (Konsolidasi — Tanpa Materi Baru):** Murid menuntaskan **1 file Tugas Konsolidasi Mingguan** di bawah ini, memastikan `npm run lint` & `npm run build` 0 error, klik **Ready for review**, dan menyelesaikan **PR Cross-Review** dengan **Checklist Dasar** antaranggota squad sebelum merge.
+
+| Minggu | Target Slice & Branch PR | Daily Exit Check (Senin–Kamis) | Deliverable Jumat (Individual + Squad) |
 |---|---|---|---|
-| **01a** | `tugas_01a.md` | Eksperimen Varian `Button`, `Input` & `Badge` | 20-30 menit (Individual) |
-| **01b** | `tugas_01b.md` | Uji Isolasi Custom Hook `useCategories` & Cleanup `ignore` | 20-30 menit (Individual) |
-| **01c** | `tugas_01c.md` | Pembandingan `ProductsPage` Sebelum vs Sesudah `useProducts` | 20-30 menit (Individual) |
-| **01d** | `tugas_01d.md` | Terapkan `Badge` & Simulasi *Graceful Degradation* + Misi Squad 1 | 20-30 menit (Individual + Squad) |
-| **02a** | `tugas_02a.md` | Pengujian Kasus Tepi Fungsi `validate` & `validateEdit` | 20-30 menit (Individual) |
-| **02b** | `tugas_02b.md` | Uji Guard Clause `ToastProvider` & Alur Arsitektur 3 File | 20-30 menit (Individual) |
-| **02c** | `tugas_02c.md` | Verifikasi Tab Network Validasi Client-Side & Toast CRUD | 20-30 menit (Individual) |
-| **02d** | `tugas_02d.md` | Implementasi Varian Toast & *Real-time Error Clearance* + Misi Squad 2 | 20-30 menit (Individual + Squad) |
-| **03a** | `tugas_03a.md` | Observasi Jeda Debounce 400ms vs 1000ms di Network Tab | 20-30 menit (Individual) |
-| **03b** | `tugas_03b.md` | Inspeksi Header `X-Total-Count` & Query `URLSearchParams` | 20-30 menit (Individual) |
-| **03c** | `tugas_03c.md` | Uji Ketahanan Refresh (F5), `reloadToken`, & Kombinasi Filter *(Hari 1-2)* | 20-30 menit (Individual) |
-| **03d** | `tugas_03d.md` | *Empty State*, Tombol Reset Filter & Uji Back/Forward + Misi Squad 3 | 20-30 menit (Individual + Squad) |
-| **04a** | `tugas_04a.md` | Audit Layout Mobile-First (320px, 375px, 768px) | 20-30 menit (Individual) |
-| **04b** | `tugas_04b.md` | Audit Endpoint `src/api/*` + **Konsensus Squad** `docs/kontrak-api.md` & `decision-log.md` | 20-30 menit (Individual + Squad) |
-| **04c** | `tugas_04c.md` | Bukti `oxlint` & `npm run build` + Persiapan Showcase v2 Squad | 20-30 menit (Individual + Squad) |
+| **Minggu 1** | **Slice 5** (`feat/slice-5-tailwind-kategori-hooks`) | Komentar Draft PR untuk unit yang dibahas (`01a`–`01c`) | `tugas/minggu-1-slice-5.md` *(di unit `01d`)* + Misi Squad 1 |
+| **Minggu 2** | **Slice 6** (`feat/slice-6-validasi-dan-toast`) | Komentar Draft PR untuk unit yang dibahas (`02a`–`02c`) | `tugas/minggu-2-slice-6.md` *(di unit `02d`)* + Misi Squad 2 |
+| **Minggu 3** | **Slice 7** (`feat/slice-7-cari-filter-pagination`) | Komentar Draft PR untuk unit yang dibahas (`03a`–`03c`) | `tugas/minggu-3-slice-7.md` *(di unit `03d`)* + Misi Squad 3 |
+| **Minggu 4** | **Slice 8** (`feat/slice-8-responsif-dan-kontrak-api`) | Komentar Draft PR untuk unit yang dibahas (`04a`–`04b`) | `tugas/minggu-4-slice-8.md` + **Konsensus Squad** `docs/kontrak-api.md` & `docs/decision-log.md` *(di `04b`–`04c`)* + Showcase v2 |
 
 ---
 

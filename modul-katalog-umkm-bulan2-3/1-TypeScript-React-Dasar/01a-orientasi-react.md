@@ -95,39 +95,18 @@ Kerjakan bersama pasangan pairing sebelum masuk ke tugas mandiri:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan tugas ini secara mandiri di kelas sebagai catatan belajar pribadi. Simpan jawaban di repositori proyekmu pada path:  
-`tugas/tugas_01a.md` *(atau sesuai struktur folder arahan mentor)*.
+Tidak perlu membuat file laporan `.md` terpisah hari ini. Buat branch mingguan **`feat/slice-0-katalog-statis`** dan buka **Draft PR** ke `main` di GitHub:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas singkat (Nama, Squad, Tanggal).
-3. Jawab 3 pertanyaan pemahaman berikut dengan bahasamu sendiri (maksimal 2-3 kalimat per nomor, jangan menyalin kalimat modul kata-per-kata):
-   - **Pertanyaan 1:** Apa perbedaan mendasar antara SPA (*Single Page Application*) dengan website konvensional (*Multi-Page Application*)? Berikan satu contoh pengalaman pengguna di keduanya.
-   - **Pertanyaan 2:** Mengapa React menggunakan Virtual DOM dan tidak langsung mengutak-atik DOM browser secara langsung setiap kali ada perubahan data?
-   - **Pertanyaan 3:** Di proyek `katalog-umkm`, sebutkan berkas mana yang menjadi "pintu masuk utama" (*entry point*) aplikasi, dan jelaskan apa fungsi `json-server` di port 3001.
-4. Lampirkan ringkasan hasil inspeksi dari file `db.seed.json`: sebutkan berapa banyak produk contoh yang tersedia dan sebutkan 4 nama field yang ada di dalamnya.
-5. Commit berkas tugas tersebut ke branch baru dan buka PR di GitHub agar rekan satu squad bisa meninjau.
-
-### Contoh Format Hasil (`tugas_01a.md`)
-
-````markdown
-# Tugas Mandiri 01a — Orientasi React & Pondasi Proyek
-Nama: Ahmad Dahlan
-Squad: Squad 2
-Tanggal: 3 November 2026
-
-## Jawaban Pertanyaan Pemahaman
-1. SPA memuat satu halaman HTML di awal dan mengganti konten lewat JavaScript tanpa refresh, seperti saat berpindah tab di Twitter/X. Website konvensional memuat ulang seluruh halaman dari awal setiap kali kita mengeklik link baru.
-2. React memakai Virtual DOM agar tidak boros tenaga. React membandingkan dulu perubahan data di memori tiruan, lalu hanya mengupdate elemen yang benar-benar berubah di browser asli.
-3. Pintu masuk utama adalah `src/main.tsx`. Sedangkan `json-server` adalah server API tiruan yang melayani data produk di port 3001 dari `db.json` seolah-olah ada server backend sungguhan.
-
-## Inspeksi `db.seed.json`
-- Total produk awal: 6 produk (4 kategori).
-- Contoh 4 nama field: `id`, `name`, `price`, `stock`.
-````
+1. **Working Commit:** Pastikan aplikasi `katalog-umkm` berjalan (`npm run dev`, `npm run lint`, `npm run build` hijau) dan lakukan commit pertama progres hari ini ke branch `feat/slice-0-katalog-statis`, lalu push dan klik **Create draft pull request**.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: struktur proyek React + inspeksi `db.seed.json` = 6 produk, 4 kategori)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat 1-2 kalimat):**
+     1. Apa perbedaan mendasar SPA vs MPA?
+     2. Mengapa React menggunakan Virtual DOM?
+     3. Berkas mana yang menjadi *entry point* aplikasi, dan apa fungsi `json-server` di port 3001?
 
 ---
 

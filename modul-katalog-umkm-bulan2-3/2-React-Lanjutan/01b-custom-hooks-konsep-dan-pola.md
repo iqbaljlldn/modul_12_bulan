@@ -157,17 +157,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_01b.md`
+Tidak perlu membuat file laporan `.md` terpisah hari ini. Lanjutkan di branch mingguan **`feat/slice-5-tailwind-kategori-hooks`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Jelaskan dengan bahasamu sendiri jawaban atas 3 pertanyaan di bawah ini:
-   - Apa perbedaan utama antara fungsi utilitas biasa (misalnya `formatRupiah`) dengan custom hook (misalnya `useCategories`)?
-   - Mengapa React melarang pemanggilan hook di dalam blok `if (isLoggedIn) { useState(...) }`?
-   - Apa fungsi variabel boolean `ignore` di dalam `useEffect` pada `useCategories.ts`?
-3. Ajukan commit & buka PR di repositori pribadimu untuk direview rekan satu squad.
+1. **Working Commit:** Pastikan `src/types/category.ts`, `src/api/categories.ts`, dan `src/hooks/useCategories.ts` lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `useCategories` memanggil `GET /categories` 1x dan aman saat error)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Apa perbedaan utama fungsi utilitas biasa (`formatRupiah`) dengan custom hook (`useCategories`)?
+     2. Mengapa React melarang pemanggilan hook di dalam blok `if (isLoggedIn) { useState(...) }`?
+     3. Apa fungsi variabel boolean `ignore` di dalam `useEffect` pada `useCategories.ts`?
 
 ---
 

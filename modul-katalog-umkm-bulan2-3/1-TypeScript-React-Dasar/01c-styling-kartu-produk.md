@@ -159,57 +159,17 @@ Diskusikan bersama pasangan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan tugas ini secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_01c.md` *(atau sesuai struktur folder arahan mentor)*
+Tidak perlu membuat file laporan `.md` terpisah hari ini. Lanjutkan di branch mingguan **`feat/slice-0-katalog-statis`**:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buat rancangan class CSS baru bernama `.badge-active` untuk produk yang statusnya aktif:
-   - Warna latar (*background*): hijau muda lembut (contoh `#e6fffa`)
-   - Warna teks: hijau tua tegas (contoh `#234e52`)
-   - Tuliskan potongan CSS-nya.
-4. Tuliskan potongan JSX cara menerapkan class tersebut pada elemen status produk secara kondisional berdasarkan nilai `product.status === 'active'`.
-5. Jawab 2 pertanyaan pemahaman:
-   - Kapan sebaiknya kita menggunakan CSS Classes biasa dan kapan kita boleh menggunakan inline style di React?
-   - Mengapa kita tidak perlu menulis media query rumit (`@media (max-width: 600px)`) hanya untuk membuat daftar kartu produk kita responsif di ponsel?
-6. Buka PR di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_01c.md`)
-
-````markdown
-# Tugas Mandiri 01c — Styling Kartu Produk
-Nama: Budi Santoso
-Squad: Squad 1
-Tanggal: 5 November 2026
-
-## 1. Aturan CSS Badge Aktif
-```css
-.badge-active {
-  display: inline-block;
-  padding: 2px 8px;
-  border-radius: 4px;
-  font-size: 0.75rem;
-  font-weight: 600;
-  background: #e6fffa;
-  color: #234e52;
-}
-```
-
-## 2. Penerapan di JSX
-```tsx
-<span className={product.status === 'active' ? 'badge-active' : 'badge'}>
-  {product.status === 'active' ? 'Tersedia' : 'Draft'}
-</span>
-```
-
-## 3. Jawaban Pertanyaan
-- CSS Classes sebaiknya menjadi standar utama untuk seluruh tata letak dan komponen yang berulang agar kode bersih dan mudah dirawat. Inline styles hanya digunakan untuk nilai yang dinamis berubah setiap waktu melalui JavaScript (misalnya lebar persentase progress bar).
-- Karena aturan `repeat(auto-fill, minmax(260px, 1fr))` pada CSS Grid sudah otomatis menghitung ruang layar: jika layar < 520px, browser otomatis menampilkan 1 kolom penuh; jika layar melebar, browser otomatis menambah jumlah kolom sesuai kelipatan minimal 260px.
-````
+1. **Working Commit:** Terapkan styling kartu produk, grid responsif (`repeat(auto-fill, minmax(260px, 1fr))`), dan class `.badge-active` untuk status `'active'` langsung di `src/index.css` & `ProductCard.tsx`. Pastikan `npm run lint` & `npm run build` hijau, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: grid kartu responsif + styling `.badge-active` vs `.badge`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Kapan sebaiknya memakai CSS Classes biasa dan kapan boleh memakai inline style di React?
+     2. Mengapa aturan `repeat(auto-fill, minmax(260px, 1fr))` bisa responsif tanpa media query rumit?
 
 ---
 

@@ -140,63 +140,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_02a.md` *(atau sesuai struktur folder arahan mentor)*
+Buat branch mingguan **`feat/slice-1-2-fetch-dan-form`** dan buka **Draft PR** ke `main` di GitHub:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buat sebuah rancangan komponen mini React bernama `StockToggle.tsx`:
-   - Komponen memiliki state boolean `isOpen` (nilai awal `false`).
-   - Terdapat sebuah tombol bertuliskan: *"Lihat Jam Operasional UMKM"*.
-   - Saat tombol diklik, nilai `isOpen` dibalik (`true` jadi `false`, `false` jadi `true`).
-   - Jika `isOpen === true`, tampilkan paragraf: `<p>Buka setiap hari: 08.00 - 17.00 WIB</p>`.
-   - Tuliskan kode lengkap komponen tersebut di dalam dokumen tugas.
-4. Jawab 2 pertanyaan singkat:
-   - Apa yang sebenarnya terjadi di balik layar saat fungsi `setter` (seperti `setIsOpen`) dipanggil oleh React?
-   - Mengapa kita dilarang keras mengubah state array secara langsung menggunakan metode `.push()`?
-5. Ajukan Pull Request di GitHub untuk diperiksa rekan squad.
-
-### Contoh Format Hasil (`tugas_02a.md`)
-
-````markdown
-# Tugas Mandiri 02a — State & useState
-Nama: Rian Pratama
-Squad: Squad 3
-Tanggal: 9 November 2026
-
-## 1. Kode Komponen StockToggle
-```tsx
-import { useState } from 'react'
-
-function StockToggle() {
-  const [isOpen, setIsOpen] = useState<boolean>(false)
-
-  return (
-    <div className="operational-box">
-      <button type="button" onClick={() => setIsOpen((prev) => !prev)}>
-        {isOpen ? 'Tutup Info Jam Operasional' : 'Lihat Jam Operasional UMKM'}
-      </button>
-
-      {isOpen && (
-        <p className="schedule-text">
-          Buka setiap hari: 08.00 - 17.00 WIB
-        </p>
-      )}
-    </div>
-  )
-}
-
-export default StockToggle
-```
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. Saat fungsi setter dipanggil, React menjadwalkan pembaharuan nilai state di memorinya. Kemudian React memanggil ulang (*re-render*) fungsi komponen tersebut dengan nilai state yang baru, menghitung perbedaannya via Virtual DOM, dan memperbarui elemen DOM browser yang relevan.
-2. Karena React mendeteksi perubahan state dengan membandingkan alamat referensi memori (*reference equality check*). Jika kita melakukan `.push()`, alamat memori array tetap sama persis, sehingga React mengira tidak ada perubahan apa pun dan tidak melakukan re-render ke layar.
-````
+1. **Working Commit:** Praktikkan `useState` (termasuk latihan `StockToggle` / state toggle atau counter immutable) langsung di proyekmu, pastikan `npm run lint` & `npm run build` hijau, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `useState` boolean & update array immutable)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Apa yang terjadi di balik layar saat fungsi setter `setState` dipanggil?
+     2. Mengapa kita dilarang mengubah state array langsung dengan `.push()`?
 
 ---
 

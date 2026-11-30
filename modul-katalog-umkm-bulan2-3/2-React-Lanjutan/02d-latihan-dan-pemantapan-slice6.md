@@ -59,20 +59,20 @@ Terapkan fungsi ini pada `onChange` komponen `<Input>` yang relevan.
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_02d.md`
+Kerjakan individual di hari Jumat dan simpan **1 file ringkasan mingguan** ini di repositori pribadimu pada:  
+`tugas/minggu-2-slice-6.md`
 
 1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Jelaskan skenario uji saat `json-server` dimatikan (`dev:web` saja) lalu tombol hapus diklik: toast varian apa yang muncul?
+2. Dokumentasikan 2 hasil uji kunci: (a) tab Network saat submit form kosong/invalid vs data valid, dan (b) toast varian apa yang muncul saat `json-server` dimatikan (`dev:web` saja) lalu tombol hapus diklik.
 3. Jalankan `npm run lint` dan `npm run build` dan tempelkan output suksesnya.
 
 ---
 
 ## Checklist Code Review Dasar Slice 6 (PR Repo Pribadi)
 
-Ajukan PR ke branch `main` repositori pribadimu, lalu minta review minimal **1 rekan satu squad**:
+Di hari Jumat, ubah **Draft PR** branch `feat/slice-6-validasi-dan-toast` menjadi **Ready for review**, lalu minta review minimal **1 rekan satu squad** sebelum kamu tekan Merge:
 
 - [ ] **Nama & Struktur Jelas:** Fungsi validasi murni (`validate`, `validateEdit`) terisolasi di `src/utils/validate.ts`; Context terstruktur dalam 3 file terpisah (`ToastContext.ts`, `ToastProvider.tsx`, `useToast.ts`).
 - [ ] **Tipe TypeScript Benar:** `FormErrors`, `RawValues`, dan `ToastType` didefinisikan eksplisit tanpa `any`.

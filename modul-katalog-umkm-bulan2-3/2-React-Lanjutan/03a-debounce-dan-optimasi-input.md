@@ -110,17 +110,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_03a.md`
+Buka **Draft PR** pada branch mingguan **`feat/slice-7-cari-filter-pagination`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Jelaskan jawaban 3 pertanyaan pemahaman:
-   - Mengapa fungsi `clearTimeout(timeoutId)` wajib ditaruh di bagian `return` dari `useEffect`?
-   - Apa yang akan terjadi jika kita lupa menyertakan cleanup function tersebut?
-   - Apa perbedaan konsep antara **Debounce** dan **Throttle**?
-3. Commit dan buka PR di repositori pribadimu untuk direview rekan squad.
+1. **Working Commit:** Pastikan `src/hooks/useDebouncedValue.ts` (bersih dari `console.log` sementara) lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `useDebouncedValue` 400ms dengan cleanup `clearTimeout`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa `clearTimeout(timeoutId)` wajib ditaruh di bagian `return` `useEffect`?
+     2. Apa yang terjadi jika cleanup function tersebut lupa ditulis?
+     3. Apa perbedaan konsep **Debounce** dan **Throttle**?
 
 ---
 

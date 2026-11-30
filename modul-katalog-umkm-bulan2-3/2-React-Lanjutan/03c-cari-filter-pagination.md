@@ -428,14 +428,15 @@ Buka browser dan lakukan uji komprehensif berikut:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas (unit ini dijalankan 2 hari: Hari 13 untuk langkah 1-4 dan Hari 14 untuk langkah 5-7) dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_03c.md`
+Lanjutkan di branch mingguan **`feat/slice-7-cari-filter-pagination`** *(unit padat ini bisa dijalankan 2 hari sesuai pacing kelas)*:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Salin contoh full query URL yang dikirim ke API saat kamu mencari produk, memilih 1 kategori, dan membuka halaman 2 (lihat tab Network).
-3. Jelaskan dengan kata-katamu sendiri: mengapa `useProducts` memakai `reloadToken` dan mendaftarkan `[filters.q, filters.categoryId, filters.sort, filters.order, filters.page, reloadToken]` di `useEffect` daripada `[filters]`?
+1. **Working Commit:** Push progres hari ini (misal Hari 1: `productFilters.ts` + `useProducts` `reloadToken`; Hari 2: `ProductFilters.tsx`, `Pagination.tsx`, dan `ProductsPage.tsx` dengan toast hapus tetap aktif) yang lolos `npm run lint` & `npm run build` ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: search debounced + filter + sort + pagination tahan F5)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman:** Mengapa `useProducts` memakai `reloadToken` dan mendaftarkan `[filters.q, filters.categoryId, filters.sort, filters.order, filters.page, reloadToken]` di `useEffect` daripada `[filters]`?
 
 ---
 

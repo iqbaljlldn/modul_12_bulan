@@ -56,16 +56,17 @@ Pada sesi **Sprint Review 4 / Showcase Akhir Bulan 3** hari Sabtu, ketiga squad 
 
 ---
 
-## 3. Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## 3. Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_04c.md`
+Kerjakan individual di hari Jumat dan simpan **1 file ringkasan mingguan** ini di repositori proyekmu pada:  
+`tugas/minggu-4-slice-8.md`
 
 1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Tempelkan bukti output sukses terminal setelah menjalankan `npm run lint` dan `npm run build` (0 error, 0 warning).
+2. Tempelkan bukti output sukses terminal setelah menjalankan `npm run lint` dan `npm run build` (0 error, 0 warning), serta pastikan `docs/kontrak-api.md` dan `docs/decision-log.md` sudah final sesuai konsensus squad.
 3. Tuliskan refleksi pribadi akhir Fase 1 (3-5 kalimat):
    - Konsep Bulan 3 mana (*Custom Hook*, *Context API*, *URL Search Params*, *Debounce*, atau *Tailwind Mobile-First*) yang paling mengubah cara pandangmu dalam menyusun kode frontend?
    - Mengapa dokumen `docs/kontrak-api.md` penting sebelum tim berpindah ke Bulan 4 (NestJS & PostgreSQL)?
+4. Ubah **Draft PR** branch `feat/slice-8-responsif-dan-kontrak-api` menjadi **Ready for review**, minta review minimal 1 rekan squad, lalu tekan Merge sebelum Showcase hari Sabtu.
 
 ---
 

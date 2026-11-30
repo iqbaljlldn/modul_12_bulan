@@ -50,21 +50,21 @@ Di aplikasi web profesional, jika salah satu endpoint pendukung (seperti kategor
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori pribadimu pada:  
-`tugas/tugas_01d.md`
+Kerjakan individual di hari Jumat dan simpan **1 file ringkasan mingguan** ini di repositori pribadimu pada:  
+`tugas/minggu-1-slice-5.md`
 
 1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Salin cuplikan penggunaan `<Badge>` di `ProductCard.tsx`.
-3. Catat hasil pengamatan saat endpoint `/categories` disimulasikan error: mengapa halaman produk tidak ikut layar putih?
+2. Salin cuplikan penggunaan `<Badge>` di `ProductCard.tsx` dan contoh 1 data produk baru dari `db.json` yang memakai kategori dinamis (`category_id` ≠ `1`).
+3. Catat hasil pengamatan saat endpoint `/categories` disimulasikan error (*graceful degradation*): mengapa halaman produk tidak ikut layar putih?
 4. Jalankan `npm run lint` dan `npm run build`, lalu tempelkan ringkasan output suksesnya.
 
 ---
 
 ## Checklist Code Review Dasar Slice 5 (PR Repo Pribadi)
 
-Buat Pull Request dari branch fitur Slice 5 ke branch `main` repositori pribadimu, lalu minta minimal **1 rekan satu squad** me-review menggunakan checklist dasar berikut sebelum di-merge:
+Di hari Jumat, ubah **Draft PR** branch `feat/slice-5-tailwind-kategori-hooks` menjadi **Ready for review**, lalu minta minimal **1 rekan satu squad** me-review menggunakan checklist dasar berikut sebelum kamu tekan Merge:
 
 - [ ] **Nama & Struktur Jelas:** `useCategories`, `useProducts`, `Button`, `Input`, `Badge` memakai penamaan konsisten di folder masing-masing (`src/hooks/`, `src/components/ui/`).
 - [ ] **Tipe TypeScript Benar:** Tidak ada `any`; `Button`/`Input`/`Badge` memakai `HTMLAttributes`/`ReactNode` yang tepat.

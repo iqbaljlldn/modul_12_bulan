@@ -359,53 +359,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3 Hari 2, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-*(Catatan: Pada Blok 3 Hari 1, fokusmu adalah menguji fitur Hapus Produk + `npm run build` dan merapikan PR Hari 1. Setelah Hari 2 selesai, kerjakan catatan tugas ini.)*
+Lanjutkan di branch mingguan **`feat/slice-3-crud-lengkap`** *(unit ini dijalankan 2 hari — Hari 1: Hapus Produk, Hari 2: Edit Produk Inline)*:
 
-Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_03b.md` *(atau sesuai struktur folder arahan mentor)*
-
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Lakukan aksi nyata pada aplikasi di browsermu:
-   - Pilih salah satu produk UMKM, klik tombol "Edit".
-   - Ubah harga menjadi `32000` dan stok menjadi `8`.
-   - Klik "Simpan". Periksa tab Network browser: catat Request Method (`PATCH`) dan URL tujuannya (contoh: `http://localhost:3001/products/2`).
-   - Buka `db.json` di VS Code dan pastikan nilainya sudah benar-benar berganti permanen.
-4. Jawab 2 pertanyaan pemahaman:
-   - Mengapa kita menggunakan metode JavaScript `.filter()` untuk operasi hapus data dan `.map()` untuk operasi edit data di state React?
-   - Mengapa meletakkan state `isEditing` di dalam `ProductCard.tsx` menjamin isolasi antarmuka yang bersih antar produk?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_03b.md`)
-
-````markdown
-# Tugas Mandiri 03b — Slice 3: Edit & Hapus Produk
-Nama: Wahyu Hidayat
-Squad: Squad 3
-Tanggal: 17 November 2026
-
-## 1. Verifikasi Aksi PATCH di Network Tab
-- Request URL: `http://localhost:3001/products/2`
-- Request Method: `PATCH`
-- Status Code: `200 OK`
-- Request Payload:
-```json
-{
-  "price": 32000,
-  "stock": 8
-}
-```
-
-Hasil terverifikasi di `db.json` pada produk ID 2: harga berubah menjadi 32000 dan stok menjadi 8.
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. Metode `.filter()` menghasilkan array baru yang hanya meloloskan item yang lolos kriteria (semua produk kecuali yang id-nya cocok dengan yang dihapus). Sedangkan `.map()` menghasilkan array baru berukuran sama dengan menyisipkan satu objek produk hasil edit pada id yang cocok. Kedua metode ini menjaga prinsip *immutability* karena tidak memutasi array asli.
-2. Karena setiap instance komponen `ProductCard` memiliki memori state independen masing-masing. Dengan meletakkan `isEditing` di level kartu, mengaktifkan mode edit pada kartu A tidak akan memengaruhi nilai state kartu B, C, atau D.
-````
+1. **Working Commit:** Push progres harianmu (Hari 1: hapus produk + konfirmasi; Hari 2: `ProductEditForm` inline + cek `PATCH` `200 OK` di tab Network dan `db.json`), pastikan `npm run lint` & `npm run build` hijau, lalu push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: hapus produk via `.filter()` / edit harga & stok inline via `.map()`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa memakai `.filter()` untuk hapus dan `.map()` untuk edit di state React?
+     2. Mengapa meletakkan `isEditing` di dalam `ProductCard.tsx` menjaga isolasi antar kartu?
 
 ---
 

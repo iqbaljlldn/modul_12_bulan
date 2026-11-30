@@ -237,14 +237,15 @@ Lakukan pengujian skenario berikut di browser:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_02c.md`
+Lanjutkan di branch mingguan **`feat/slice-6-validasi-dan-toast`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Dokumentasikan hasil verifikasi tab Network saat mencoba submit form kosong vs data valid (lampirkan screenshot/catatan status HTTP).
-3. Jelaskan secara singkat mengapa atribut `required` bawaan browser perlu dilepas setelah kita memakai `validate()` kustom.
+1. **Working Commit:** Pastikan validasi di `ProductForm.tsx` & `ProductEditForm.tsx` serta toast CRUD berjalan dan lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: submit form invalid diblokir sebelum request POST + toast tambah/edit/hapus jalan)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman:** Mengapa atribut `required` bawaan browser perlu dilepas setelah kita memakai `validate()` kustom, dan apa bukti di tab Network saat form invalid di-submit?
 
 ---
 

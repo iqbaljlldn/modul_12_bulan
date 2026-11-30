@@ -219,14 +219,15 @@ export default ProductsPage
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_01c.md`
+Lanjutkan di branch mingguan **`feat/slice-5-tailwind-kategori-hooks`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Bandingkan secara ringkas struktur `ProductsPage.tsx` milikmu di akhir Bulan 2 dengan sesudah memakai `useProducts` + `useCategories`: logika apa saja yang berhasil dipindahkan keluar dari komponen UI?
-3. Tambahkan 1 produk baru dari form dengan kategori `Kerajinan` atau `Fashion`, lalu catat isi objek produk terbaru tersebut dari `db.json` (pastikan `category_id` bukan lagi selalu `1`).
+1. **Working Commit:** Pastikan `useProducts.ts`, dropdown kategori di `ProductForm`/`ProductEditForm`, dan `ProductsPage.tsx` lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: CRUD produk via `useProducts` + kategori dinamis dari `db.json`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman:** Bandingkan singkat `ProductsPage.tsx` sebelum vs sesudah memakai `useProducts` — logika apa yang berhasil dipindahkan keluar dari komponen UI?
 
 ---
 

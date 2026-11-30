@@ -89,15 +89,15 @@ Diskusikan bersama anggota squad di Blok 2 dan pastikan `docs/decision-log.md` m
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual lalu sinkronkan catatan hasilnya bersama squad, simpan di repositori proyekmu pada:  
-`tugas/tugas_04b.md`
+Lanjutkan di branch mingguan **`feat/slice-8-responsif-dan-kontrak-api`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Pastikan seluruh nama field di `docs/kontrak-api.md` (seperti `merchant_name`, `category_id`, `created_at`) memakai `snake_case` yang identik dengan `db.seed.json`.
-3. Jawab singkat: perubahan apa yang paling berdampak pada kode frontend saat nanti backend NestJS mengganti format respons pagination atau menambah objek `category` di `/products`?
-4. Commit `docs/kontrak-api.md`, `docs/decision-log.md`, dan `tugas/tugas_04b.md` lewat PR untuk direview rekan squad.
+1. **Working Commit:** Commit draf `docs/kontrak-api.md` dan `docs/decision-log.md` (pastikan semua nama field `snake_case` konsisten dengan `db.seed.json`) lalu push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: tabel endpoint `/products` & `/categories` + catatan perbedaan NestJS)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman:** Perubahan apa yang paling berdampak pada kode frontend saat nanti backend NestJS mengganti format respons pagination atau menambahkan objek relasi `category` di `/products`?
 
 ---
 

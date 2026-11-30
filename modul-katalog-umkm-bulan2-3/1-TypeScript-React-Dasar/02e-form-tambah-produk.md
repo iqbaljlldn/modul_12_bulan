@@ -280,28 +280,26 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_02e.md` *(atau sesuai struktur folder arahan mentor)*
+Kerjakan secara mandiri di hari Jumat dan simpan **1 file ringkasan mingguan** di repo proyekmu pada:  
+`tugas/minggu-2-slice-1-2.md`
 
 ### Instruksi Pengerjaan
 
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buka browser dan tambahkan 1 produk baru melalui form di aplikasi katalogmu (contoh: *"Kripik Singkong Balado 200g"*, Harga `15000`, Stok `30`).
-   - Periksa tab Network browser: catat Request Method (`POST`) dan status respons yang diberikan server (`201 Created`).
-   - Buka berkas `db.json` di VS Code dan pastikan produk barumu sudah tercatat dengan nomor `id` otomatis.
-   - Salin objek JSON produk barumu tersebut ke dalam berkas tugas.
-4. Jawab 2 pertanyaan pemahaman:
-   - Mengapa kita menambahkan produk baru ke state `products` menggunakan sintaks spread `[...currentProducts, newProduct]` dan bukan melakukan fetch ulang seluruh daftar produk dari server?
-   - Mengapa atribut `disabled={isSubmitting}` pada tombol submit sangat penting untuk kenyamanan dan keamanan transaksi pengguna?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
+1. Buat berkas baru sesuai path di atas dan tuliskan identitas diri (Nama, Squad, Tanggal).
+2. Buka browser dan tambahkan 1 produk baru melalui form di aplikasi katalogmu (contoh: *"Kripik Singkong Balado 200g"*, Harga `15000`, Stok `30`).
+   - Periksa tab Network browser: catat Request Method (`POST`) dan status respons (`201 Created`).
+   - Buka berkas `db.json` di VS Code dan salin objek JSON produk barumu yang sudah mendapat `id` otomatis ke dalam berkas tugas.
+3. Jawab 2 pertanyaan pemahaman:
+   - Mengapa kita menambahkan produk baru ke state `products` dengan spread `[...currentProducts, newProduct]` daripada fetch ulang seluruh daftar?
+   - Mengapa `disabled={isSubmitting}` pada tombol submit penting untuk mencegah duplikasi data?
+4. Jalankan `npm run lint` dan `npm run build` (0 error), commit berkas ini, lalu ubah **Draft PR** branch `feat/slice-1-2-fetch-dan-form` menjadi **Ready for review** agar direview rekan squad sebelum kamu tekan Merge!
 
-### Contoh Format Hasil (`tugas_02e.md`)
+### Contoh Format Hasil (`minggu-2-slice-1-2.md`)
 
 ````markdown
-# Tugas Mandiri 02e — Slice 2: Form Tambah Produk
+# Tugas Konsolidasi Minggu 2 — Slice 1 & 2: Fetch & Form Tambah Produk
 Nama: Hendra Wijaya
 Squad: Squad 2
 Tanggal: 13 November 2026
@@ -335,7 +333,7 @@ Data tersimpan di `db.json`:
 
 Walaupun kode berada di **repositori pribadi** masing-masing, squad berkolaborasi memastikan seluruh anggota siap untuk Sprint Review Sabtu (**12-15 menit per squad**):
 
-1. **PR Cross-Review Antaranggota:** Pastikan semua anggota squad sudah me-review PR Slice 1 & 2 milik temannya (cek apakah `useEffect` punya dependency array `[]` dan cleanup `ignore`, serta tombol submit punya `disabled={isSubmitting}`).
+1. **PR Cross-Review Antaranggota:** Pastikan semua anggota squad sudah mengubah Draft PR `feat/slice-1-2-fetch-dan-form` menjadi Ready for Review dan saling cek apakah `useEffect` punya dependency array `[]` + cleanup `ignore`, serta tombol submit punya `disabled={isSubmitting}`.
 2. **Gladi Resik Demo (Repo Diundi Mentor):** Pastikan `db.json` terisi rapi dan seluruh langkah `npm run dev`, `lint`, serta `build` berjalan bersih di laptop ke-4 anggota.
 3. **Pembagian Peran Demo Squad:**
    - **Driver Demo:** Mendemokan loading state → daftar produk dari `json-server` → tambah produk baru tanpa reload halaman.

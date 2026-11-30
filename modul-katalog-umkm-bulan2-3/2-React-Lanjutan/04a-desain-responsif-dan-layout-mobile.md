@@ -113,17 +113,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_04a.md`
+Buka **Draft PR** pada branch mingguan **`feat/slice-8-responsif-dan-kontrak-api`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Jelaskan jawaban 3 pertanyaan pemahaman:
-   - Mengapa pendekatan *Mobile-First* lebih disukai dibandingkan *Desktop-First* di Tailwind CSS?
-   - Jika sebuah elemen diberi class `p-2 sm:p-4 lg:p-8`, berapa ukuran padding yang aktif saat website dibuka di layar selebar `800px`?
-   - Apa risiko jika tombol aksi di layar HP diberi padding terlalu kecil (misalnya `p-0.5`)?
-3. Commit dan buka PR di repositori pribadimu untuk direview rekan squad.
+1. **Working Commit:** Pastikan penyesuaian Mobile-First di `ProductList.tsx`, `ProductFilters.tsx`, `ProductForm.tsx`, dan `Pagination.tsx` bebas horizontal scroll di lebar `320px`–`375px` dan lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: layout 1/2/3 kolom responsif + touch target aman di layar 375px)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa pendekatan *Mobile-First* lebih disukai dibandingkan *Desktop-First* di Tailwind CSS?
+     2. Jika elemen diberi class `p-2 sm:p-4 lg:p-8`, padding mana yang aktif di layar `800px`?
+     3. Apa risiko jika tombol aksi di layar HP diberi padding terlalu kecil (`p-0.5`)?
 
 ---
 

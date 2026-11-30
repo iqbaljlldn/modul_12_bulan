@@ -214,27 +214,25 @@ Diskusikan bersama pasangan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_01d.md` *(atau sesuai struktur folder arahan mentor)*
+Kerjakan secara mandiri di hari Jumat dan simpan **1 file ringkasan mingguan** di repo proyekmu pada:  
+`tugas/minggu-1-slice-0.md`
 
 ### Instruksi Pengerjaan
 
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Bayangkan produk UMKM membutuhkan satu informasi tambahan: nomor kode barang unik / SKU (*Stock Keeping Unit*), contoh: `"KRP-001"`.
-   - Perbarui definisi `interface Product` di berkas tugasmu dengan menambahkan kolom `sku: string`.
-   - Tunjukkan bagaimana baris JSX di `ProductCard.tsx` untuk menampilkan teks kode SKU tersebut di bawah nama produk (misalnya: `<small className="product-sku">SKU: {product.sku}</small>`).
-4. Jawab 2 pertanyaan pemahaman:
-   - Jika kita tidak sengaja menghapus atribut `key={product.id}` pada saat melakukan `.map()` di `ProductList.tsx`, apakah aplikasi langsung mati total (layar putih) atau tetap tampil dengan peringatan? Di mana peringatan itu bisa dilihat?
-   - Mengapa kita meletakkan fungsi `formatRupiah` di folder `src/utils/` dan bukan menulisnya langsung berulang-ulang di dalam setiap komponen kartu?
-5. Commit hasil kerjamu dan ajukan Pull Request di GitHub untuk direview rekan squad.
+1. Buat berkas baru sesuai path di atas dan tuliskan identitas diri (Nama, Squad, Tanggal).
+2. Bayangkan produk UMKM membutuhkan satu informasi tambahan: nomor kode barang unik / SKU (*Stock Keeping Unit*), contoh: `"KRP-001"`.
+   - Tuliskan rancangan `interface Product` yang sudah ditambahkan `sku: string` dan baris JSX menampilkannya di `ProductCard.tsx`.
+3. Jawab 2 pertanyaan pemahaman:
+   - Jika kita lupa menyertakan `key={product.id}` pada `.map()` di `ProductList.tsx`, apakah aplikasi langsung layar putih atau tampil dengan peringatan? Di mana peringatan itu terlihat?
+   - Mengapa kita meletakkan fungsi `formatRupiah` di `src/utils/` dan bukan menulisnya berulang-ulang di dalam tiap komponen kartu?
+4. Jalankan `npm run lint` dan `npm run build` (pastikan 0 error), commit berkas ini, lalu ubah **Draft PR** branch `feat/slice-0-katalog-statis` menjadi **Ready for review** agar direview rekan squad sebelum kamu tekan Merge!
 
-### Contoh Format Hasil (`tugas_01d.md`)
+### Contoh Format Hasil (`minggu-1-slice-0.md`)
 
 ````markdown
-# Tugas Mandiri 01d — Slice 0: List Rendering
+# Tugas Konsolidasi Minggu 1 — Slice 0: List Rendering
 Nama: Muhammad Farhan
 Squad: Squad 2
 Tanggal: 6 November 2026
@@ -273,8 +271,8 @@ export interface Product {
 
 Walaupun setiap anggota membangun di **repositori pribadi (`katalog-umkm`)** masing-masing, squad tetap bekerja sebagai satu tim untuk Sprint Review Sabtu (durasi **12-15 menit per squad**):
 
-1. **Saling Review PR (Wajib sebelum merge):** Pastikan keempat anggota squad sudah membuka PR Slice 0 di repo masing-masing dan mendapat minimal 1 review/approval dari rekan satu squad.
-2. **Simulasi & Cek Kelayakan Demo:** Di Blok 3 Hari 5, pastikan aplikasi di laptop *setiap* anggota squad bisa berjalan mulus (`npm run dev`, `npm run lint`, dan `npm run build` lolos 0 error) — mentor bisa mengundi repo siapa saja untuk tampil di proyektor hari Sabtu.
+1. **Saling Review PR (Wajib sebelum merge):** Pastikan keempat anggota squad sudah mengubah Draft PR `feat/slice-0-katalog-statis` menjadi Ready for Review dan mendapat minimal 1 review/approval dari rekan satu squad.
+2. **Simulasi & Cek Kelayakan Demo:** Di Blok 3 hari Jumat, pastikan aplikasi di laptop *setiap* anggota squad bisa berjalan mulus (`npm run dev`, `npm run lint`, dan `npm run build` lolos 0 error) — mentor bisa mengundi repo siapa saja untuk tampil di proyektor hari Sabtu.
 3. **Pembagian Peran Demo Squad:**
    - **Driver Demo (1-2 orang):** Menjalankan aplikasi di browser dan menunjukkan daftar kartu produk + badge `Draft`/`Stok Habis`.
    - **Code Explorer (1 orang):** Memperlihatkan `interface Product` dan fungsi `.map()` dengan `key` unik di VS Code.

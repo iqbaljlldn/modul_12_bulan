@@ -163,53 +163,17 @@ Diskusikan bersama pasangan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_01b.md` *(atau sesuai struktur folder arahan mentor)*
+Tidak perlu membuat file laporan `.md` terpisah hari ini. Lanjutkan di branch mingguan **`feat/slice-0-katalog-statis`**:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Buat komponen baru bernama `ProductBadge.tsx` sederhana (boleh tulis & uji langsung di proyek atau rancang rapi di catatan kode). Komponen ini menerima dua props bertipe:
-   - `text`: bertipe `string`
-   - `isDanger`: bertipe `boolean` (opsional, nilai bawaan `false`)
-3. Tuliskan kode komponen `ProductBadge` tersebut di dokumen markdown tugas.
-4. Jawab 2 pertanyaan singkat:
-   - Mengapa kita wajib menyertakan atribut `key={product.id}` saat menggunakan `.map()` di React? Apa risikonya jika kita menggunakan indeks array (`key={index}`)?
-   - Apa yang dimaksud dengan sifat props yang *read-only*? Mengapa komponen `ProductCard` dilarang mengubah langsung `product.price = 5000` di dalam bodinya?
-5. Commit berkas jawaban di branch fiturmu dan buka PR di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_01b.md`)
-
-````markdown
-# Tugas Mandiri 01b — JSX & Komponen Bertipe
-Nama: Siti Aisyah
-Squad: Squad 3
-Tanggal: 4 November 2026
-
-## Kode Komponen ProductBadge
-```tsx
-interface ProductBadgeProps {
-  text: string
-  isDanger?: boolean
-}
-
-function ProductBadge({ text, isDanger = false }: ProductBadgeProps) {
-  return (
-    <span className={`badge ${isDanger ? 'badge-danger' : 'badge-default'}`}>
-      {text}
-    </span>
-  )
-}
-
-export default ProductBadge
-```
-
-## Jawaban Pertanyaan
-1. Atribut `key` adalah pengenal unik bagi React untuk melacak item mana yang ditambah, dihapus, atau diubah urutannya. Jika menggunakan indeks array (`key={index}`), saat data diurutkan ulang atau disaring, React bisa keliru merender state elemen dan menyebabkan bug tampilan.
-2. Sifat *read-only* berarti komponen anak hanya bertugas menampilkan data yang dikirimkan induknya tanpa hak mengubah sumber aslinya. Jika komponen anak mengubah nilai props langsung, alur data menjadi tidak terduga dan merusak prinsip alur data satu arah (*one-way data flow*).
-````
+1. **Working Commit:** Tambahkan komponen bertipe `ProductCard.tsx` (dan opsional `ProductBadge.tsx` dengan prop `text: string` & `isDanger?: boolean`) langsung di proyekmu, pastikan `npm run lint` & `npm run build` hijau, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `ProductCard` bertipe props + conditional rendering badge `Draft`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa wajib menyertakan `key={product.id}` saat `.map()` dan bukan `key={index}`?
+     2. Apa maksud sifat props *read-only* — mengapa `ProductCard` dilarang mengubah `product.price = 5000`?
 
 ---
 

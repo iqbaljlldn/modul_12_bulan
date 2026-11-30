@@ -48,20 +48,21 @@ Jika semua bekerja mulus, kamu baru saja merasakan kekuatan arsitektur URL-as-St
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_03d.md`
+Kerjakan individual di hari Jumat dan simpan **1 file ringkasan mingguan** ini di repositori pribadimu pada:  
+`tugas/minggu-3-slice-7.md`
 
 1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Dokumentasikan skenario uji Empty State & tombol Back/Forward: apa yang muncul di layar saat kata kunci `"zzzzzzz"` diketik, dan apakah `Reset Semua Filter` membersihkan query string URL?
-3. Jalankan `npm run lint` dan `npm run build` dan tempelkan output suksesnya.
+2. Salin contoh full query URL dari tab Network saat kamu memfilter kategori + mencari produk + membuka halaman 2, beserta nilai header `X-Total-Count`.
+3. Dokumentasikan skenario uji *Empty State* (`"zzzzzzz"`), tombol `Reset Semua Filter`, serta tombol Back/Forward browser.
+4. Jalankan `npm run lint` dan `npm run build` dan tempelkan output suksesnya.
 
 ---
 
 ## Checklist Code Review Dasar Slice 7 (PR Repo Pribadi)
 
-Ajukan PR ke branch `main` repositori pribadimu, lalu minta review minimal **1 rekan satu squad**:
+Di hari Jumat, ubah **Draft PR** branch `feat/slice-7-cari-filter-pagination` menjadi **Ready for review**, lalu minta review minimal **1 rekan satu squad** sebelum kamu tekan Merge:
 
 - [ ] **Nama & Struktur Jelas:** `fetchPage`, `useDebouncedValue`, `ProductFilters`, `Pagination` dan tipe `ProductFilters` tertata rapi.
 - [ ] **Tipe TypeScript Benar:** Header `X-Total-Count` dibaca via `fetchPage<T>` tanpa `any`; props `ProductFilters` dan `Pagination` bertipe eksplisit.

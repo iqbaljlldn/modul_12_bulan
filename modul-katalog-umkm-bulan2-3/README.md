@@ -8,11 +8,13 @@ Setiap bab dirancang per topik spesifik (`.md`) dengan pendekatan **Product-Driv
 
 ## Model Belajar & Ritme Harian
 
-Program berlangsung dalam jadwal belajar terstruktur (Senin - Sabtu):
-- **Blok 1 (08.00 - 10.00 / 120 menit):** Standup harian (10-15m), guided reading / mini-lesson (maks 25m), dan coding terbimbing bersama mentor.
-- **Blok 2 (10.30 - 11.20 / 50 menit):** Pairing (driver/navigator rolling) dan debug clinic. Tanpa penambahan materi baru.
-- **Blok 3 (13.00 - 14.20 / 80 menit):** Tugas mandiri individual (20-30m) dikerjakan di kelas dengan mentor siaga, dilanjutkan PR code review dan lightning demo singkat.
-- **Malam:** Bebas tugas wajib. Hanya bacaan santai atau eksplorasi opsional.
+Program berlangsung dalam jadwal belajar terstruktur (**Senin - Sabtu**) dengan model **Weekly Slice Anchor + Daily Commit & Exit Check**:
+- **Senin–Kamis (*Adaptive Pacing*):**
+  - **Blok 1 (08.00 - 10.00 / 120 menit):** Standup harian (10-15m), guided reading / mini-lesson (maks 25m), dan coding terbimbing bersama mentor. Kecepatan perpindahan unit (`01a`, `01b`, dst.) elastis mengikuti daya serap kelas.
+  - **Blok 2 (10.30 - 11.20 / 50 menit):** Pairing (driver/navigator rolling) dan debug clinic. **Tanpa penambahan materi baru.**
+  - **Blok 3 (13.00 - 14.20 / 80 menit):** **Daily Ship & Exit Check (20-30m):** push minimal **1 working commit** pada **Draft PR** branch Slice minggu ini sesuai progres materi hari itu + tulis **3 baris Exit Check** di komentar Draft PR *(apa yang jalan hari ini, 1 hal yang masih bingung/error, dan 1 jawaban cek pemahaman)*. Dilanjutkan review singkat / lightning demo.
+- **Jumat (Konsolidasi Slice — Tanpa Materi Baru):** Hari *buffer* wajib untuk menutup sisa pacing Senin–Kamis, Debug Clinic, merampungkan **1 tugas konsolidasi mingguan (`tugas/minggu-<n>-slice-<x>.md`)**, mengubah Draft PR menjadi **Ready for Review**, dan menyelesaikan **PR Cross-Review** antaranggota squad sebelum merge.
+- **Malam:** Bebas tugas wajib. Hanya bacaan santai atau eksplorasi opsional (`LATIHAN-TAMBAHAN.md`).
 - **Sabtu (Tanpa Materi Baru):** Hari kelas wajib untuk **Sprint Review** (demo live tiap squad — 3 squad @ 12-15 menit) dan **Sprint Retrospektif** (Mad/Sad/Glad atau I Like/I Wish/What If). **Tidak boleh ada materi baru di hari Sabtu.**
 
 Model evaluasi menggunakan **Checklist Kapabilitas** (*Siap / Hampir Siap / Perlu Pendampingan*) tanpa sistem penilaian angka akademik.

@@ -248,44 +248,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3 Hari 2, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-*(Catatan: Pada Hari 1 di Blok 3, uji dulu alur klik kartu → `/products/:id`; pada Hari 2 setelah penanganan 404 & reset state tuntas, simpan catatan ini di `tugas/tugas_04b.md` di repo proyekmu.)*
+Lanjutkan di branch mingguan **`feat/slice-4-routing-dan-audit`** *(unit ini dijalankan 2 hari — Hari 1: rute `/products/:id`, Hari 2: penanganan 404 & reset state)*:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Lakukan pengujian di browsermu:
-   - Akses produk yang valid (`/products/1`): salin judul produk dan harga yang tampil.
-   - Akses produk dengan ID palsu (`/products/999`): salin pesan yang tampil di layar dan pastikan tombol link "Kembali ke Katalog Utama" berfungsi.
-   - Buka tab Network pada saat mengakses `/products/999`, catat status HTTP yang diberikan oleh `json-server` (`404 Not Found`).
-4. Jawab 2 pertanyaan pemahaman:
-   - Mengapa kita memeriksa `if (error instanceof ApiError && error.status === 404)` secara spesifik di `ProductDetailPage.tsx`? Apa bahayanya jika kita hanya menampilkan `error.message` mentah kepada pembeli umum?
-   - Mengapa kita wajib menyertakan `[id]` di dalam dependency array `useEffect` dan me-reset `setErrorMessage(null)` setiap kali `id` berubah pada `ProductDetailPage.tsx`?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_04b.md`)
-
-````markdown
-# Tugas Mandiri 04b — Slice 4: Halaman Detail Produk
-Nama: Bagas Wicaksono
-Squad: Squad 3
-Tanggal: 20 November 2026
-
-## 1. Hasil Pengujian Halaman Detail
-- Pengujian ID Valid (`/products/1`):
-  - Nama: Keripik Tempe Original
-  - Harga: Rp 18.000 (Stok: 120)
-- Pengujian ID Tidak Ada (`/products/999`):
-  - Pesan Tampilan: `Produk tidak ditemukan`
-  - Tombol Kembali: Berfungsi kembali ke URL `/`
-  - Status Network Tab: `404 Not Found` pada request `http://localhost:3001/products/999`
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. Pesan error teknis bawaan seperti "Permintaan gagal dengan kode status 404" terdengar menyeramkan dan membingungkan bagi pembeli UMKM biasa yang tidak mengerti istilah pemrograman. Dengan mendeteksi `error.status === 404`, kita bisa mengubah pesan teknis tersebut menjadi kalimat bahasa Indonesia yang ramah dan menenangkan ("Produk tidak ditemukan") disertai tautan kembali yang jelas.
-2. Karena jika pengguna bernavigasi antar produk langsung dari halaman detail, React memakai ulang komponen yang sama. Memasukkan `[id]` memastikan `useEffect` dipicu ulang, dan me-reset `setErrorMessage(null)` memastikan pesan error 404 lama tidak menempel saat pengguna pindah ke produk yang valid.
-````
+1. **Working Commit:** Push progres harianmu (`ProductDetailPage.tsx`, uji `/products/1` & `/products/999` yang menghasilkan `404 Not Found` ramah pengguna), pastikan `npm run lint` & `npm run build` hijau, lalu push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: halaman detail produk + penanganan 404 ramah pengguna)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa memeriksa `error instanceof ApiError && error.status === 404` secara spesifik lebih baik daripada menampilkan pesan error mentah?
+     2. Mengapa `[id]` wajib ada di dependency array `useEffect` dan `setErrorMessage(null)` perlu di-reset saat `id` berubah?
 
 ---
 

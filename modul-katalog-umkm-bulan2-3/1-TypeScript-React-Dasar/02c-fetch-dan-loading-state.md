@@ -195,53 +195,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_02c.md` *(atau sesuai struktur folder arahan mentor)*
+Lanjutkan di branch mingguan **`feat/slice-1-2-fetch-dan-form`**:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buka browser Developer Tools (tekan tombol F12 atau klik kanan > Inspect), buka tab **Network**, lalu refresh halaman katalogmu.
-   - Temukan baris request ke `products`.
-   - Catat: Request URL, Request Method, Status Code, dan Type.
-   - Buka sub-tab **Response** dan tuliskan 1 contoh cuplikan objek produk yang dikembalikan server.
-4. Jawab 2 pertanyaan pemahaman:
-   - Apa yang akan terjadi pada tampilan pengguna jika seorang programmer lupa menulis blok `finally { setIsLoading(false) }` saat panggilan API mengalami error jaringan?
-   - Mengapa kita tidak boleh menganggap bahwa `fetch()` otomatis melempar error saat server memberikan respons HTTP 404 (Not Found)?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_02c.md`)
-
-````markdown
-# Tugas Mandiri 02c — Slice 1: Fetch API
-Nama: Fajar Nugraha
-Squad: Squad 2
-Tanggal: 11 November 2026
-
-## 1. Hasil Inspeksi Network Tab
-- Request URL: `http://localhost:3001/products`
-- Request Method: `GET`
-- Status Code: `200 OK`
-- Type: `fetch` / `json`
-
-Contoh potongan data respons:
-```json
-{
-  "id": 1,
-  "name": "Keripik Tempe Original",
-  "price": 18000,
-  "stock": 120,
-  "status": "active"
-}
-```
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. Jika lupa menulis `setIsLoading(false)` di blok `finally`, maka saat terjadi error, state `isLoading` akan tetap bernilai `true` selamanya. Akibatnya, pengguna akan terus-menerus melihat tulisan "Sedang memuat..." tanpa pernah tahu bahwa request-nya sebenarnya sudah gagal.
-2. Karena spesifikasi bawaan `fetch()` hanya menolak Promise (*reject*) jika terjadi kegagalan jaringan fisik (misalnya komputer offline atau server down total). Selama server masih bisa menjawab (walaupun jawabannya adalah 404 atau 500), Promise tetap dianggap selesai (*resolved*). Oleh karena itu, kita wajib memeriksa properti `response.ok` secara manual.
-````
+1. **Working Commit:** Pastikan `src/api/http.ts`, `src/api/products.ts`, dan `ProductsPage.tsx` (loading, error, dan data dari `http://localhost:3001/products`) lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `GET /products` status `200 OK` di tab Network + loading & error state)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Apa yang terjadi jika lupa menulis `finally { setIsLoading(false) }` saat request error?
+     2. Mengapa `fetch()` tidak otomatis melempar error saat server membalas `404`?
 
 ---
 

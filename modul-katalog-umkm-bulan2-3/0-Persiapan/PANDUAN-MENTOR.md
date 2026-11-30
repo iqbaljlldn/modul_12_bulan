@@ -14,7 +14,7 @@ Program berjalan dalam jadwal 250 menit/hari dengan model kerja tim software eng
 | *Istirahat* | 10.00 - 10.30 | 30 menit | Rehat santai, rileksasi mata dan pikiran. |
 | **Blok 2** | 10.30 - 11.20 | 50 menit | **Pairing & Debug Clinic:** Praktik berpasangan (driver/navigator bergantian tiap 25m). **Tanpa materi baru.** Sesi khusus mengurai error instalasi, Git, atau environment. |
 | *Istirahat* | 11.20 - 13.00 | 100 menit | Istirahat siang, makan, dan ibadah. |
-| **Blok 3** | 13.00 - 14.20 | 80 menit | **Tugas Mandiri (20-30m):** Murid mengerjakan latihan individual di kelas dengan mentor siaga.<br>**PR Code Review & Lightning Demo (50m):** Review PR oleh rekan satu squad/pasangan, lalu demo singkat pencapaian hari ini.<br>*(Catatan Hari Persiapan: karena belum masuk Unit 01a, Blok 3 langsung diisi praktik PR pertama dari `03` dan simulasi format bantuan `04`).* |
+| **Blok 3** | 13.00 - 14.20 | 80 menit | **Daily Ship & Exit Check (20-30m):** Di hari Senin–Kamis, murid push minimal **1 working commit** pada **Draft PR** branch Slice minggu itu + menulis **3 baris Exit Check** di komentar Draft PR. Di hari **Jumat (Konsolidasi — Tanpa Materi Baru)**, murid menuntaskan 1 tugas konsolidasi mingguan dan mengubah Draft PR menjadi **Ready for Review**.<br>**PR Code Review & Lightning Demo (50m):** Review PR oleh rekan satu squad/pasangan, lalu demo singkat pencapaian hari ini.<br>*(Catatan Hari Persiapan: karena belum masuk Unit 01a, Blok 3 langsung diisi praktik Draft PR pertama dari `03` dan simulasi format bantuan `04`).* |
 | **Malam** | Fleksibel | Bebas | **Tidak ada tugas wajib.** Hanya bacaan santai atau eksplorasi opsional bagi yang berminat. |
 
 ### Sabtu: Sprint Review & Retrospektif (Tanpa Materi Baru)

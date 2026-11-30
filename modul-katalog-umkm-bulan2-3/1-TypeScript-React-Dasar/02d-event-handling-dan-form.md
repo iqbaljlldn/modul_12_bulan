@@ -139,98 +139,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_02d.md` *(atau sesuai struktur folder arahan mentor)*
+Lanjutkan di branch mingguan **`feat/slice-1-2-fetch-dan-form`**:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buat sebuah rancangan komponen form umpan balik pelanggan bernama `CustomerFeedbackForm.tsx`:
-   - State formulir memiliki 2 kolom: `customerName` (string) dan `rating` (string berisi pilihan nilai "5", "4", "3", "2", "1").
-   - Gunakan satu fungsi `handleChange` untuk menangani perubahan pada `<input type="text">` dan `<select>`.
-   - Tangani submit formulir dengan `event.preventDefault()` dan tampilkan teks terima kasih di bawah formulir setelah submit berhasil.
-   - Tuliskan kode lengkap komponen tersebut di dalam dokumen tugas.
-4. Jawab 2 pertanyaan pemahaman:
-   - Apa yang dimaksud dengan istilah *Controlled Component* di React? Sebutkan dua atribut penting yang membuat sebuah input menjadi controlled!
-   - Jelaskan bagaimana sintaks `[name]: value` pada JavaScript mempermudah kita saat membuat form dengan puluhan kolom input!
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_02d.md`)
-
-````markdown
-# Tugas Mandiri 02d — Event Handling & Form
-Nama: Anisa Rahma
-Squad: Squad 3
-Tanggal: 12 November 2026
-
-## 1. Kode Komponen CustomerFeedbackForm
-```tsx
-import { useState } from 'react'
-import type { ChangeEvent, FormEvent } from 'react'
-
-interface FeedbackValues {
-  customerName: string
-  rating: string
-}
-
-function CustomerFeedbackForm() {
-  const [values, setValues] = useState<FeedbackValues>({
-    customerName: '',
-    rating: '5',
-  })
-  const [submittedMessage, setSubmittedMessage] = useState<string | null>(null)
-
-  function handleChange(event: ChangeEvent<HTMLInputElement | HTMLSelectElement>) {
-    const { name, value } = event.target
-    setValues((prev) => ({ ...prev, [name]: value }))
-  }
-
-  function handleSubmit(event: FormEvent<HTMLFormElement>) {
-    event.preventDefault()
-    setSubmittedMessage(`Terima kasih atas ulasan bintang ${values.rating} dari ${values.customerName}!`)
-    setValues({ customerName: '', rating: '5' })
-  }
-
-  return (
-    <div>
-      <form onSubmit={handleSubmit}>
-        <label>
-          Nama Pelanggan:
-          <input
-            name="customerName"
-            value={values.customerName}
-            onChange={handleChange}
-            required
-          />
-        </label>
-
-        <label>
-          Rating Kepuasan:
-          <select name="rating" value={values.rating} onChange={handleChange}>
-            <option value="5">Bintang 5 - Sangat Puas</option>
-            <option value="4">Bintang 4 - Puas</option>
-            <option value="3">Bintang 3 - Cukup</option>
-          </select>
-        </label>
-
-        <button type="submit">Kirim Ulasan</button>
-      </form>
-
-      {submittedMessage && <p role="status">{submittedMessage}</p>}
-    </div>
-  )
-}
-
-export default CustomerFeedbackForm
-```
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. *Controlled Component* adalah elemen formulir HTML yang nilainya dikendalikan dan disimpan langsung di dalam state React, bukan dibiarkan dikelola sendiri oleh memori DOM browser. Dua atribut kunci penentunya adalah `value` (yang disambungkan ke variabel state) dan `onChange` (yang memanggil fungsi setter state saat ada input baru).
-2. Sintaks `[name]: value` memanfaatkan fitur *computed property name*. Dengan memberikan atribut `name` pada tiap elemen input yang nilainya sama persis dengan nama properti di objek state, kita cukup menulis satu fungsi `handleChange` universal untuk menangani semua input berapapun jumlahnya.
-````
+1. **Working Commit:** Praktikkan controlled form (`value` + `onChange` dengan `[name]: value` + `event.preventDefault()`) di proyekmu, pastikan `npm run lint` & `npm run build` hijau, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: form controlled multi-input dengan satu `handleChange`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Sebutkan 2 atribut kunci yang membuat elemen `<input>` menjadi *Controlled Component*!
+     2. Bagaimana sintaks `[name]: value` mempermudah penanganan form banyak kolom?
 
 ---
 

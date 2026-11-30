@@ -80,28 +80,27 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_03c.md` *(atau sesuai struktur folder arahan mentor)*
+Kerjakan secara mandiri di hari Jumat dan simpan **1 file ringkasan mingguan** di repo proyekmu pada:  
+`tugas/minggu-3-slice-3.md`
 
 ### Instruksi Pengerjaan
 
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buat sebuah diagram alur data berbasis teks atau Mermaid untuk fitur penambahan produk di aplikasi Katalog UMKM:
-   - Komponen apa yang menyimpan state formulir penambahan produk?
-   - Komponen apa yang memegang state daftar produk utama?
-   - Bagaimana data berpindah dari formulir saat tombol "Simpan Produk" diklik hingga kartu baru berhasil muncul di layar?
-4. Jawab 2 pertanyaan pemahaman:
-   - Apa yang dimaksud dengan istilah *Lifting State Up*? Kapan seorang frontend engineer tahu bahwa sebuah state harus diangkat ke atas?
-   - Jelaskan konsep alur data satu arah (*one-way data flow*) di React! Apa keuntungan konsep ini dibanding sistem di mana komponen anak bisa bebas mengubah state komponen induk secara langsung?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
+1. Buat berkas baru sesuai path di atas dan tuliskan identitas diri (Nama, Squad, Tanggal).
+2. Buat sebuah diagram alur data berbasis teks atau Mermaid untuk fitur penambahan/edit produk di aplikasi Katalog UMKM:
+   - Komponen apa yang menyimpan state formulir & `isEditing`?
+   - Komponen apa yang memegang state daftar produk utama (`products`)?
+   - Bagaimana data berpindah dari aksi klik sampai tampilan kartu berubah?
+3. Jawab 2 pertanyaan pemahaman:
+   - Apa yang dimaksud dengan *Lifting State Up* dan kapan state harus diangkat ke atas?
+   - Jelaskan konsep alur data satu arah (*one-way data flow*) di React dan keuntungannya saat debugging!
+4. Jalankan `npm run lint` dan `npm run build` (0 error), commit berkas ini, lalu ubah **Draft PR** branch `feat/slice-3-crud-lengkap` menjadi **Ready for review** agar direview rekan squad sebelum kamu tekan Merge!
 
-### Contoh Format Hasil (`tugas_03c.md`)
+### Contoh Format Hasil (`minggu-3-slice-3.md`)
 
 ````markdown
-# Tugas Mandiri 03c — State Management & Alur Data
+# Tugas Konsolidasi Minggu 3 — Slice 3: CRUD & State Management
 Nama: Dina Mariana
 Squad: Squad 1
 Tanggal: 18 November 2026
@@ -121,9 +120,9 @@ Tanggal: 18 November 2026
 
 ## Misi Squad Mingguan (Persiapan Sprint Review 3 — Sabtu)
 
-Sebelum masuk ke minggu terakhir Bulan 2, siapkan demo squad untuk Sprint Review Sabtu (**12-15 menit per squad**) bersama rekan satu squad pada sesi Konsolidasi Hari 15:
+Sebelum masuk ke minggu terakhir Bulan 2, siapkan demo squad untuk Sprint Review Sabtu (**12-15 menit per squad**) bersama rekan satu squad pada hari Jumat (Konsolidasi tanpa materi baru):
 
-1. **PR Cross-Review CRUD Lengkap:** Pastikan keempat anggota squad sudah menyelesaikan PR Slice 3 (`PATCH` edit inline & `DELETE` produk) dan saling cek kasus tepi (*apakah klik "Edit" hanya membuka 1 kartu, bukan semua kartu?*).
+1. **PR Cross-Review CRUD Lengkap:** Pastikan keempat anggota squad sudah mengubah Draft PR `feat/slice-3-crud-lengkap` menjadi Ready for Review dan saling cek kasus tepi (*apakah klik "Edit" hanya membuka 1 kartu, bukan semua kartu?*).
 2. **Cek Kualitas Kolektif:** Pastikan keempat laptop siap tampil jika diundi mentor (`npm run lint` & `npm run build` hijau).
 3. **Pembagian Peran Demo Squad:**
    - **Driver Demo:** Mendemokan fitur edit harga/stok inline dan hapus produk dengan dialog konfirmasi.

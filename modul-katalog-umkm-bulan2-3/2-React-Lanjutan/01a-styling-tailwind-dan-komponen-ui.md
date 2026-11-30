@@ -153,18 +153,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_01a.md`
+Tidak perlu membuat file laporan `.md` terpisah hari ini. Lakukan 2 langkah ini di branch mingguan **`feat/slice-5-tailwind-kategori-hooks`** (buka **Draft PR** ke `main` di GitHub jika belum dibuat):
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Tempelkan kode komponen `src/components/ui/Badge.tsx` yang kamu buat beserta contoh pemakaian keempat variannya.
-3. Jawab 3 pertanyaan pemahaman berikut:
-   - Apa keuntungan `extends ButtonHTMLAttributes<HTMLButtonElement>` dibanding menulis sendiri prop `onClick` dan `disabled`?
-   - Mengapa kita menggabungkan `className` bawaan dengan `className` tambahan dari prop (`${variantClasses[variant]} ${className}`)?
-   - Jika tribe memutuskan menggunakan CSS Module alih-alih Tailwind, apa saja yang perlu diubah dari komponen `Button` di atas?
-4. Commit dan ajukan PR ke repositori pribadimu untuk direview rekan squad.
+1. **Working Commit:** Pastikan `Button.tsx`, `Input.tsx`, dan `Badge.tsx` berjalan tanpa error (`npm run lint` & `npm run build` hijau), lalu commit & push progres hari ini ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: Tailwind v4 + 3 komponen UI atomik)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (pilih & jawab singkat 1-2 kalimat):**
+     1. Apa keuntungan `extends ButtonHTMLAttributes<HTMLButtonElement>` dibanding menulis sendiri prop `onClick` dan `disabled`?
+     2. Mengapa kita menggabungkan `className` bawaan dengan `className` tambahan dari prop (`${variantClasses[variant]} ${className}`)?
+     3. Jika tribe memutuskan menggunakan CSS Module alih-alih Tailwind, apa saja yang perlu diubah dari komponen `Button` di atas?
 
 ---
 

@@ -170,58 +170,17 @@ Diskusikan bersama rekan pairing:
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_03a.md` *(atau sesuai struktur folder arahan mentor)*
+Buat branch mingguan **`feat/slice-3-crud-lengkap`** dan buka **Draft PR** ke `main` di GitHub:
 
-### Instruksi Pengerjaan
-
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Lakukan pengujian langsung fungsi API melalui terminal (menggunakan `curl`) atau via browser console:
-   - Jalankan perintah PATCH untuk mengubah harga produk ID 1 menjadi `22000`:
-     ```bash
-     curl -X PATCH http://localhost:3001/products/1 -H "Content-Type: application/json" -d "{\"price\": 22000}"
-     ```
-   - Catat respon yang dikembalikan server.
-   - Buka `http://localhost:3001/products/1` di browser untuk memastikan harga sudah terupdate di `db.json`.
-4. Jawab 2 pertanyaan pemahaman:
-   - Mengapa kita menggunakan metode `PATCH` dan bukan `PUT` saat memperbarui harga atau stok produk UMKM di aplikasi kita?
-   - Mengapa kita membuat class `ApiError` yang menyimpan properti `status: number` alih-alih cukup memakai `new Error("Gagal")` biasa?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad.
-
-### Contoh Format Hasil (`tugas_03a.md`)
-
-````markdown
-# Tugas Mandiri 03a — HTTP Methods & API Patterns
-Nama: Ilham Maulana
-Squad: Squad 1
-Tanggal: 16 November 2026
-
-## 1. Bukti Uji Coba PATCH
-Perintah cURL:
-`curl -X PATCH http://localhost:3001/products/1 -H "Content-Type: application/json" -d "{\"price\": 22000}"`
-
-Respon Server:
-```json
-{
-  "id": 1,
-  "name": "Keripik Tempe Original",
-  "description": "Keripik tempe renyah tanpa pengawet, kemasan 250 gram.",
-  "price": 22000,
-  "stock": 120,
-  "status": "active",
-  "category_id": 1,
-  "merchant_name": "Dapur Bu Sari",
-  "created_at": "2026-01-12T08:00:00Z"
-}
-```
-
-## 2. Jawaban Pertanyaan Pemahaman
-1. `PATCH` hanya memperbarui kolom yang kita kirimkan (dalam contoh ini: kolom harga saja), sedangkan kolom lain yang tidak dikirimkan tetap utuh tersimpan di database. Jika kita memakai `PUT`, kita diwajibkan mengirim seluruh data objek lengkap; jika ada satu kolom terlewat, database bisa mengosongkan kolom tersebut.
-2. `ApiError` menyimpan angka kode status HTTP (seperti 404 atau 500). Dengan informasi kode status ini, blok `catch` di komponen React kita dapat membuat keputusan cerdas: jika `error.status === 404`, kita bisa menampilkan teks "Produk tidak ditemukan", bukan sekadar pesan error generik yang membingungkan pengguna.
-````
+1. **Working Commit:** Tambahkan `ApiError`, `updateProduct` (`PATCH`), dan `deleteProduct` (`DELETE`) di `src/api/`, lalu uji `curl -X PATCH http://localhost:3001/products/1 -H "Content-Type: application/json" -d "{\"price\": 22000}"` untuk memverifikasi perubahan di `db.json`. Pastikan `npm run lint` & `npm run build` hijau, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `ApiError` + `updateProduct`/`deleteProduct` teruji via cURL)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa kita memakai `PATCH` dan bukan `PUT` saat memperbarui harga/stok?
+     2. Mengapa kita membuat class `ApiError` yang menyimpan `status: number`?
 
 ---
 

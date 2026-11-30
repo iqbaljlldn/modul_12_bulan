@@ -185,18 +185,18 @@ Kerjakan berpasangan (driver/navigator):
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Daily Ship & Exit Check (Blok 3, 20-30 Menit)
 
-Kerjakan individual di kelas dan simpan hasilnya di repositori proyekmu pada:  
-`tugas/tugas_02a.md`
+Tidak perlu membuat file laporan `.md` terpisah hari ini. Buka **Draft PR** pada branch mingguan **`feat/slice-6-validasi-dan-toast`**:
 
-1. Tuliskan identitas diri (Nama, Squad, Tanggal).
-2. Tempelkan kode `validate` yang sudah ditambahkan aturan panjang minimal nama UMKM.
-3. Jawab 3 pertanyaan pemahaman:
-   - Mengapa kita menggunakan `values.name.trim().length === 0` daripada sekadar `values.name === ''`?
-   - Mengapa `Number.isNaN(price)` perlu diperiksa setelah pemanggilan `Number(values.price)`?
-   - Apa keunggulan menulis aturan validasi di `src/utils/validate.ts` dibandingkan menulis `if/else` langsung di dalam komponen `ProductForm.tsx`?
-4. Commit dan buka PR di repositori pribadimu untuk direview rekan squad.
+1. **Working Commit:** Pastikan `src/utils/validate.ts` (termasuk aturan minimal 3 karakter untuk `merchant_name` dan `validateEdit`) serta `src/components/ui/Input.tsx` lolos `npm run lint` & `npm run build`, lalu commit & push ke Draft PR.
+2. **Exit Check (3 Baris di Komentar Draft PR GitHub):**
+   - **Yang jalan hari ini:** *(misal: `validate` + `validateEdit` + `aria-invalid` di `Input.tsx`)*
+   - **Yang masih bingung / error:** *(tulis jujur jika ada, atau "Tidak ada")*
+   - **Cek pemahaman (jawab singkat):**
+     1. Mengapa kita menggunakan `values.name.trim().length === 0` daripada sekadar `values.name === ''`?
+     2. Mengapa `Number.isNaN(price)` perlu diperiksa setelah `Number(values.price)`?
+     3. Apa keunggulan menulis aturan validasi di `src/utils/validate.ts` dibandingkan `if/else` langsung di `ProductForm.tsx`?
 
 ---
 

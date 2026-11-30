@@ -88,25 +88,24 @@ Pada sesi Sprint Review hari Sabtu, ketiga squad akan mendemokan Mini Katalog UM
 
 ---
 
-## Tugas Mandiri (Blok 3, Estimasi 20-30 Menit)
+## Tugas Konsolidasi Mingguan (Jumat — Blok 3, Tanpa Materi Baru)
 
-Kerjakan secara mandiri di kelas. Simpan hasilnya di repo proyekmu pada:  
-`tugas/tugas_04c.md` *(atau sesuai struktur folder arahan mentor)*
+Kerjakan secara mandiri di hari Jumat dan simpan **1 file ringkasan mingguan** di repo proyekmu pada:  
+`tugas/minggu-4-slice-4.md`
 
 ### Instruksi Pengerjaan
 
-1. Buat berkas baru sesuai path di atas.
-2. Tuliskan identitas diri (Nama, Squad, Tanggal).
-3. Buka terminal di laptopmu, jalankan `npm run lint` dan `npm run build`. Salin baris output sukses yang dihasilkan terminal ke dalam berkas tugas.
-4. Tuliskan refleksi pribadi singkat (3-5 kalimat) menjawab pertanyaan:
+1. Buat berkas baru sesuai path di atas dan tuliskan identitas diri (Nama, Squad, Tanggal).
+2. Buka terminal di laptopmu, jalankan `npm run lint` dan `npm run build`. Salin baris output sukses yang dihasilkan terminal ke dalam berkas tugas.
+3. Tuliskan refleksi pribadi singkat (3-5 kalimat) menjawab pertanyaan:
    - Dari seluruh materi Bulan 2 (JSX, Props, State, useEffect, Fetch API, Form Controlled, PATCH/DELETE, dan React Router), konsep mana yang awalnya terasa paling sulit tetapi sekarang sudah kamu pahami?
    - Mengapa proses refactoring dan membersihkan kode mati (*dead code*) sebelum showcase sangat penting bagi reputasi sebuah tim pengembang software?
-5. Ajukan Pull Request di GitHub untuk direview rekan squad sebelum sesi Gladi Resik & Showcase Sabtu.
+4. Commit berkas ini, ubah **Draft PR** branch `feat/slice-4-routing-dan-audit` menjadi **Ready for review**, minta review minimal 1 rekan squad, lalu tekan Merge sebelum Showcase hari Sabtu!
 
-### Contoh Format Hasil (`tugas_04c.md`)
+### Contoh Format Hasil (`minggu-4-slice-4.md`)
 
 ````markdown
-# Tugas Mandiri 04c — Konsolidasi & Code Audit
+# Tugas Konsolidasi Minggu 4 — Slice 4: Audit & Showcase v1
 Nama: Rahmat Hidayatullah
 Squad: Squad 1
 Tanggal: 23 November 2026

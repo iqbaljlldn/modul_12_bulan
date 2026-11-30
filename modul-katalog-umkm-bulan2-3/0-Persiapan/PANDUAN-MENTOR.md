@@ -37,7 +37,7 @@ Program berjalan dalam jadwal 250 menit/hari dengan model kerja tim software eng
 ## Urutan Mengajar Bab Persiapan
 
 1. **`01-tentang-modul-ini.md` (Blok 1 awal):** Jelaskan cara belajar *Product-Driven*: produk hidup lewat irisan kecil (*slice*), dan sambungkan dengan artefak **Bulan 1** (Wireframe Figma `03b` serta backlog `03e`). Tegaskan batas *scope* Bulan 2–3 fokus pada **Must-Have** (Katalog & Kelola Produk) sebelum fitur *Could-Have* (WAHA, Chatbot, Ekspedisi) masuk pasca-Bulan 4.
-2. **`02-setup-starter.md` (Blok 1 sisa & Blok 2):** Pandu **SEMUA 12 murid** merakit proyek `katalog-umkm` dari nol via `npm create vite@latest` sampai `npm run dev` dan GitHub push berhasil. Pastikan mereka mengetik `json-server@0.17.4` (bukan latest). Ini titik paling sering macet.
+2. **`02-setup-starter.md` (Blok 1 sisa & Blok 2):** Awali 10–15 menit dengan menjelaskan **istilah baru yang belum ada di pre-program** (*Node.js, `npm`, `package.json` vs `package-lock.json` vs `node_modules/`, `-D` devDependencies, Vite, `tsc`, `json-server`, `oxlint`, dan `localhost` + port*). Setelah itu, pandu **SEMUA 12 murid** merakit proyek `katalog-umkm` dari nol via `npm create vite@latest` sampai `npm run dev` dan GitHub push berhasil. Pastikan mereka mengetik `json-server@0.17.4` (bukan latest). Ini titik paling sering macet.
 3. **`03-alur-git-dan-pr.md` (Blok 3 awal):** Praktikkan langsung alur branch → commit deskriptif (`feat:`/`docs:`) → push → buat PR di GitHub → cek manual `npm run lint` & `npm run build` → code review oleh rekan satu squad → merge oleh pembuat PR.
 4. **`04-format-minta-bantuan.md` (Blok 3 akhir):** Simulasikan menulis format 4 poin minta bantuan dan tempel panduannya di papan pengumuman kelas.
 

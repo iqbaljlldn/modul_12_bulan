@@ -25,6 +25,46 @@ Proyek `katalog-umkm` berdiri di laptopmu dari nol, terhubung ke GitHub, menampi
 
 ---
 
+## Kenalan Dulu: Apa Itu Node.js, `npm`, `package.json`, Vite, dll.?
+
+Di pre-program sebelumnya, kamu menulis JavaScript lalu menjalankannya langsung di dalam **browser** lewat tag `<script>`. Mulai Bulan 2, kita masuk ke ekosistem pengembangan aplikasi web modern yang memakai beberapa *tool* di terminal. **Jangan cuma copy-paste perintah — pahami dulu peran masing-masing:**
+
+### 1. Node.js (`node`) & `npm`
+- **Node.js (`node`):** Mesin (*runtime*) yang memungkinkan JavaScript dijalankan **di luar browser** — langsung di terminal laptopmu atau di server. Tanpa Node.js, kita tidak bisa menjalankan Vite, TypeScript, `json-server`, maupun backend NestJS di Bulan 4 nanti.
+- **`npm` (Node Package Manager):** "Toko aplikasi / gudang paket" resmi untuk ekosistem Node.js. Saat kamu install Node.js, `npm` otomatis ikut terpasang. Kamu memakai `npm` untuk mengunduh *library* buatan orang lain (seperti React, Vite, Tailwind) dan menjalankan skrip proyek.
+  - `npm install` (atau `npm i`): mengunduh semua paket yang tertulis di `package.json`.
+  - `npm install <paket>`: memasang paket yang dipakai **saat aplikasi berjalan di user** (masuk ke `dependencies`, contoh: `react`).
+  - `npm install -D <paket>`: memasang paket yang hanya dipakai **saat ngoding/pengembangan** (masuk ke `devDependencies`, contoh: `vite`, `oxlint`, `json-server`).
+  - `npm run <nama-skrip>`: menjalankan perintah pintasan yang terdaftar di bagian `"scripts"` dalam `package.json`.
+  - `npm create <template>`: membuat kerangka proyek baru secara otomatis (misalnya `npm create vite@latest`).
+  - `npx <paket>`: menjalankan CLI sebuah paket sekali pakai tanpa perlu meng-install-nya secara global.
+- **`nvm` / `fnm`** *(sekilas)*: Pengelola versi Node.js di laptop, berguna jika suatu saat kamu perlu berpindah versi Node (misalnya upgrade ke Node 26).
+
+### 2. Trio Wajib Proyek JS: `package.json`, `package-lock.json`, & `node_modules/`
+
+| File / Folder | Analogi | Fungsinya | Masuk Git? |
+|---|---|---|---|
+| **`package.json`** | **KTP & Daftar Belanja** | Menyimpan identitas proyek, daftar library (`dependencies` & `devDependencies`), dan daftar pintasan perintah (`scripts`). | **Wajib commit** |
+| **`package-lock.json`** | **Struk Belanja Detail** | Mengunci versi persis setiap paket dan sub-paketnya agar hasil `npm install` di laptop semua anggota tim 100% identik. | **Wajib commit** |
+| **`node_modules/`** | **Gudang Fisik** | Folder berisi ribuan file hasil unduhan `npm install` (ukurannya bisa ratusan MB). | **DILARANG commit** *(otomatis masuk `.gitignore`)* |
+
+> [!TIP]
+> Kalau kamu meng-clone proyek dari GitHub dan melihat folder `node_modules/` tidak ada, itu **normal**! Cukup jalankan `npm install` sekali di terminal, maka `npm` akan membaca `package.json` + `package-lock.json` dan membangun ulang `node_modules/` di laptopmu.
+
+### 3. Tooling Proyek yang Kita Pasang Hari Ini
+
+| Tool / Istilah | Peran Sederhananya |
+|---|---|
+| **Vite (`vite`)** | *Dev server* & *build tool* super cepat. Menerjemahkan TypeScript & JSX menjadi JS yang dipahami browser, menyalakan web lokal, dan otomatis memperbarui tampilan saat file disimpan (*HMR*). |
+| **TypeScript Compiler (`tsc`)** | Satpam pengecek tipe data. Perintah `tsc -b` memastikan tidak ada salah tipe data atau salah ketik properti sebelum aplikasi di-build. |
+| **`json-server`** | **Mock API (API palsu sementara)** di Bulan 2–3. Mengubah file teks `db.json` menjadi server REST API sungguhan agar kita bisa latihan `fetch` sebelum membuat backend NestJS asli di Bulan 4. |
+| **`concurrently`** | Alat bantu untuk menyalakan **2 perintah terminal sekaligus** (`vite` dan `json-server`) cukup dengan 1 perintah `npm run dev`. |
+| **`oxlint`** | **Linter** (satpam kualitas kode) yang menegur bug umum & pelanggaran aturan React Hooks sebelum kode dijalankan. |
+| **`localhost` & Port (`5173`, `3001`)** | `localhost` = laptopmu sendiri (`127.0.0.1`). **Port** ibarat "nomor pintu" di dalam gedung yang sama: pintu `:5173` melayani frontend Vite, sedangkan pintu `:3001` melayani mock API `json-server` agar keduanya tidak tabrakan. |
+| **`.env` & `.gitignore`** | `.env` menyimpan konfigurasi lingkungan/rahasia (seperti `VITE_API_URL` atau password database nanti). `.gitignore` memberi tahu Git file/folder mana yang **tidak boleh** ikut ter-upload ke GitHub (`node_modules/`, `.env`, `db.json`). |
+
+---
+
 ## Langkah demi Langkah Merakit Proyek (45–60 Menit)
 
 ### 1. Buat Proyek React + TypeScript dengan Vite
@@ -222,9 +262,11 @@ Sebelum mulai coding di Bulan 2, pahami 2 hal penting pada template Vite modern 
 ## Cek Pemahaman & Diagnostik
 
 Jawab pertanyaan ini bersama pasangan pairing di Blok 2:
-1. Apa bedanya `npm run dev` dengan `npm run dev:web`?
-2. Mengapa `json-server` dikunci di versi `0.17.4` dan tidak boleh di-upgrade ke `1.x`?
-3. Mengapa `db.json` dimasukkan ke `.gitignore`, sedangkan `db.seed.json` ikut di-commit ke Git?
+1. Apa bedanya **Node.js** dengan **npm**, dan mengapa kita butuh bendera `-D` saat menjalankan `npm install -D json-server@0.17.4 concurrently oxlint`?
+2. Mengapa `package.json` & `package-lock.json` **wajib** di-commit ke Git, sedangkan folder `node_modules/` **dilarang** di-commit?
+3. Apa bedanya `npm run dev` dengan `npm run dev:web`, serta apa fungsi nomor port `5173` dan `3001`?
+4. Mengapa `json-server` dikunci di versi `0.17.4` dan tidak boleh di-upgrade ke `1.x`?
+5. Mengapa `db.json` dimasukkan ke `.gitignore`, sedangkan `db.seed.json` ikut di-commit ke Git?
 
 ---
 

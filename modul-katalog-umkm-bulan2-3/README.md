@@ -13,7 +13,7 @@ Program berlangsung dalam jadwal belajar terstruktur (Senin - Sabtu):
 - **Blok 2 (10.30 - 11.20 / 50 menit):** Pairing (driver/navigator rolling) dan debug clinic. Tanpa penambahan materi baru.
 - **Blok 3 (13.00 - 14.20 / 80 menit):** Tugas mandiri individual (20-30m) dikerjakan di kelas dengan mentor siaga, dilanjutkan PR code review dan lightning demo singkat.
 - **Malam:** Bebas tugas wajib. Hanya bacaan santai atau eksplorasi opsional.
-- **Sabtu:** Sprint Review (demo live tiap squad — 3 squad @ 12-15 menit) dan Sprint Retrospektif (Mad/Sad/Glad atau I Like/I Wish/What If).
+- **Sabtu (Tanpa Materi Baru):** Hari kelas wajib untuk **Sprint Review** (demo live tiap squad — 3 squad @ 12-15 menit) dan **Sprint Retrospektif** (Mad/Sad/Glad atau I Like/I Wish/What If). **Tidak boleh ada materi baru di hari Sabtu.**
 
 Model evaluasi menggunakan **Checklist Kapabilitas** (*Siap / Hampir Siap / Perlu Pendampingan*) tanpa sistem penilaian angka akademik.
 

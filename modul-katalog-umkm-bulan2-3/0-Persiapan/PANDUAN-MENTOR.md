@@ -17,10 +17,11 @@ Program berjalan dalam jadwal 250 menit/hari dengan model kerja tim software eng
 | **Blok 3** | 13.00 - 14.20 | 80 menit | **Tugas Mandiri (20-30m):** Murid mengerjakan latihan individual di kelas dengan mentor siaga.<br>**PR Code Review & Lightning Demo (50m):** Review PR oleh rekan satu squad/pasangan, lalu demo singkat pencapaian hari ini.<br>*(Catatan Hari Persiapan: karena belum masuk Unit 01a, Blok 3 langsung diisi praktik PR pertama dari `03` dan simulasi format bantuan `04`).* |
 | **Malam** | Fleksibel | Bebas | **Tidak ada tugas wajib.** Hanya bacaan santai atau eksplorasi opsional bagi yang berminat. |
 
-### Sabtu: Sprint Review & Retrospektif
+### Sabtu: Sprint Review & Retrospektif (Tanpa Materi Baru)
 
+- **Aturan Wajib:** Hari Sabtu tetap hari belajar aktif di kelas, **khusus untuk evaluasi & demo — tidak boleh ada penambahan materi baru.**
 - **Sprint Review (09.00 - 10.00):** Demo live tiap squad (**3 squad @ 12-15 menit**: presentasi fitur slice di browser + tab Network API + tanya jawab/review kode singkat).
-- **Sprint Retrospektif (10.15 - 11.30):** Evaluasi ritme kerja tim menggunakan papan Mad/Sad/Glad atau I Like/I Wish/What If, lalu susun action item untuk minggu berikutnya. *(Sabtu bebas PR setelah sesi selesai.)*
+- **Sprint Retrospektif (10.15 - 11.30):** Evaluasi ritme kerja tim menggunakan papan Mad/Sad/Glad atau I Like/I Wish/What If, lalu susun action item untuk minggu berikutnya. *(Setelah sesi Sabtu selesai, tidak ada PR tambahan untuk hari Minggu.)*
 
 ---
 

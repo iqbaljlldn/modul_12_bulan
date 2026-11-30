@@ -1,7 +1,7 @@
 # Panduan Mentor — 2. React Lanjutan (Bulan 3)
 
 **Peserta:** 12 orang, dibagi menjadi 3 squad rolling berbasis kekuatan (masing-masing 4 orang).  
-**Durasi:** 4 minggu (20 hari belajar efektif + 4 Sabtu Sprint Review, mencakup Slice 5–8).  
+**Durasi:** 4 minggu / 24 hari kelas aktif (20 hari materi & praktik Senin–Jumat + 4 hari Sabtu Sprint Review tanpa materi baru, mencakup Slice 5–8).  
 **Rasio Waktu:** 30% konsep/mini-lesson : 70% praktik langsung dan coding terbimbing.  
 **Tooling Utama:** **Node.js 26**, Vite + React + TypeScript, Tailwind CSS v4 (`@tailwindcss/vite`), `json-server@0.17.4` (dikunci, jangan upgrade ke `1.x`), dan `oxlint`.
 
@@ -31,14 +31,15 @@ Jadwal harian residensial berdurasi 250 menit dibagi menjadi 3 blok terstruktur:
 | **Blok 3** | 13.00 - 14.20 | 80 menit | **Tugas Mandiri (20-30m):** Dikerjakan individual di kelas dalam folder repo proyek (`tugas/tugas_<kode>.md`), mentor siaga menjawab pertanyaan.<br>**PR Code Review Checklist & Lightning Demo (50m):** Murid membuka PR ke branch `main` repo pribadinya. Minimal 1 rekan squad mereview dengan **Checklist Dasar** (nama jelas? tipe benar? ada bug? lolos `npm run lint` & `npm run build`?), dilanjutkan demo singkat 1-2 squad. |
 | **Malam** | Fleksibel | Bebas | **Tidak ada tugas wajib.** Menjaga ritme istirahat murid. Hanya bahan bacaan santai atau tantangan opsional di `LATIHAN-TAMBAHAN.md` bagi yang selesai lebih cepat. |
 
-### Sabtu: Sprint Review & Retrospektif Mingguan
+### Sabtu: Sprint Review & Retrospektif Mingguan (Tanpa Materi Baru)
 
+- **Aturan Wajib:** Hari Sabtu adalah hari kelas aktif khusus evaluasi & demo — **tidak boleh ada materi baru di hari Sabtu.**
 - **Sprint Review (09.00 - 10.00):** Demo live tiap squad (**3 squad @ 12-15 menit**). Setiap akhir minggu (`01d`, `02d`, `03d`, `04c`) memuat **Misi Squad Mingguan**: keempat anggota memastikan PR repo masing-masing lolos review, membagi peran demo (Driver Demo, DevTools/Code Inspector, Storyteller Bug), dan mentor mengundi repo anggota yang ditampilkan di proyektor. Khusus Minggu 4, Sprint Review diperluas menjadi **Showcase Mini Katalog UMKM v2 + Presentasi Kontrak API ke calon Chapter Backend**.
-- **Sprint Retrospektif (10.15 - 11.30):** Evaluasi ritme kerja tim pada akhir Minggu 2 (tengah bulan) dan Minggu 4 (akhir bulan) menggunakan papan **Mad / Sad / Glad** atau **I Like / I Wish / What If** *(Minggu 1 & 3 cukup retrospektif kilat 15 menit)*. Mentor memfasilitasi tanpa menghakimi. *(Sabtu bebas PR setelah kelas selesai.)*
+- **Sprint Retrospektif (10.15 - 11.30):** Evaluasi ritme kerja tim pada akhir Minggu 2 (tengah bulan) dan Minggu 4 (akhir bulan) menggunakan papan **Mad / Sad / Glad** atau **I Like / I Wish / What If** *(Minggu 1 & 3 cukup retrospektif kilat 15 menit)*. Mentor memfasilitasi tanpa menghakimi. *(Setelah sesi Sabtu selesai, tidak ada PR tambahan untuk hari Minggu.)*
 
 ---
 
-## 2. Peta Sesi 4 Minggu (20 Hari Belajar + 4 Sabtu Review)
+## 2. Peta Sesi 4 Minggu (Senin–Jumat Materi & Praktik + Sabtu Review Tanpa Materi Baru)
 
 ```text
 Minggu 1: Kategori, Tailwind CSS v4 & Custom Hook (Slice 5)

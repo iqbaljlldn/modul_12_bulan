@@ -1,7 +1,7 @@
 # Panduan Mentor — 1. TypeScript & React Dasar (Bulan 2)
 
 **Peserta:** 12 orang, dibagi menjadi 3 squad rolling (masing-masing 4 orang).  
-**Durasi:** 4 minggu (20 hari belajar efektif + 4 Sabtu Sprint Review).  
+**Durasi:** 4 minggu / 24 hari kelas aktif (20 hari materi & praktik Senin–Jumat + 4 hari Sabtu Sprint Review tanpa materi baru).  
 **Rasio Waktu:** 30% konsep/mini-lesson : 70% praktik langsung dan coding terbimbing.
 
 ---
@@ -19,14 +19,15 @@ Jadwal harian residensial berdurasi 250 menit dibagi menjadi 3 blok terstruktur:
 | **Blok 3** | 13.00 - 14.20 | 80 menit | **Tugas Mandiri (20-30m):** Dikerjakan individual di kelas dalam folder repo proyek (`tugas/tugas_<kode>.md`), mentor siaga menjawab pertanyaan.<br>**PR Code Review & Lightning Demo (50m):** Murid membuka PR di repo GitHub-nya, rekan squad melakukan review silang, dan 1-2 squad mendemokan hasil kodenya. |
 | **Malam** | Fleksibel | Bebas | **Tidak ada tugas wajib.** Menjaga ritme istirahat murid. Hanya bahan bacaan pengantar santai atau latihan stretch opsional bagi yang berminat. |
 
-### Sabtu: Sprint Review & Retrospektif Mingguan
+### Sabtu: Sprint Review & Retrospektif Mingguan (Tanpa Materi Baru)
 
+- **Aturan Wajib:** Hari Sabtu adalah hari kelas aktif khusus evaluasi & demo — **tidak boleh ada materi baru di hari Sabtu.**
 - **Sprint Review (09.00 - 10.00):** Demo live tiap squad (3 squad @12-15 menit). Setiap akhir minggu (`01d`, `02e`, `03c`, `04c`) memuat **Misi Squad Mingguan**: seluruh anggota squad memastikan repo masing-masing sudah di-review lewat PR, lalu membagi peran demo (Driver Demo, Inspector DevTools/Kode, Storyteller Bug). Mentor mengundi repo anggota mana yang ditampilkan di proyektor agar seluruh squad saling peduli progres rekannya.
-- **Sprint Retrospektif (10.15 - 11.30):** Evaluasi ritme kerja tim menggunakan papan **Mad / Sad / Glad** atau **I Like / I Wish / What If**. Mentor memfasilitasi tanpa menghakimi, menyepakati perbaikan kerja sama untuk minggu berikutnya. *(Sabtu bebas PR setelah kelas selesai.)*
+- **Sprint Retrospektif (10.15 - 11.30):** Evaluasi ritme kerja tim menggunakan papan **Mad / Sad / Glad** atau **I Like / I Wish / What If**. Mentor memfasilitasi tanpa menghakimi, menyepakati perbaikan kerja sama untuk minggu berikutnya. *(Setelah sesi Sabtu selesai, tidak ada PR tambahan untuk hari Minggu.)*
 
 ---
 
-## 2. Peta Sesi 4 Minggu (5 Hari Belajar + Sabtu Review)
+## 2. Peta Sesi 4 Minggu (Senin–Jumat Materi & Praktik + Sabtu Review Tanpa Materi Baru)
 
 Setiap minggu dipetakan secara realistis untuk pemula (unit padat dipecah 2 hari, bukan dipadatkan):
 
